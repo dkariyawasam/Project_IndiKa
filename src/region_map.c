@@ -3037,6 +3037,46 @@ static void GetPlayerPositionOnRegionMap_HandleOverrides(void)
             GetPlayerPositionOnRegionMap();
         }
         break;
+    case MAPSEC_ROUTE_13:
+        if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE13)
+         && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE13))
+        {
+            // The western stretch used to be the north end of Route 14.
+            sMapCursor->x = gSaveBlock1Ptr->pos.x < 24 ? 15
+                : 16 + (gSaveBlock1Ptr->pos.x - 24) / 36;
+            sMapCursor->y = 11;
+        }
+        else
+            GetPlayerPositionOnRegionMap();
+        break;
+    case MAPSEC_ROUTE_14:
+        if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE14)
+         && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE14))
+        {
+            sMapCursor->x = 15;
+            sMapCursor->y = gSaveBlock1Ptr->pos.y < 40 ? 12
+                : gSaveBlock1Ptr->pos.y < 50 ? 13 : 14;
+        }
+        else
+            GetPlayerPositionOnRegionMap();
+        break;
+    case MAPSEC_ROUTE_19:
+        if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE19_EAST)
+         && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE19_EAST))
+        {
+            sMapCursor->x = 11 + gSaveBlock1Ptr->pos.x / 17;
+            sMapCursor->y = 14;
+        }
+        else if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE19)
+              && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE19))
+        {
+            // Keep the original north/south shore separate from the east branch.
+            sMapCursor->y = gSaveBlock1Ptr->pos.y < 40 ? 13 : 14;
+            sMapCursor->x = sMapCursor->y == 13 ? 10 : 9 + gSaveBlock1Ptr->pos.x / 12;
+        }
+        else
+            GetPlayerPositionOnRegionMap();
+        break;
     case MAPSEC_ROUTE_21:
         if (gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE21_NORTH))
         {
