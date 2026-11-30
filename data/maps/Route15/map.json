@@ -16,18 +16,23 @@
   "connections": [
     {
       "map": "MAP_FUCHSIA_CITY",
-      "offset": 7,
+      "offset": 10,
       "direction": "left"
     },
     {
       "map": "MAP_ROUTE14",
-      "offset": -23,
+      "offset": 0,
       "direction": "right"
     },
     {
       "map": "MAP_VERMILION_HARBOR",
       "offset": 0,
       "direction": "up"
+    },
+    {
+      "map": "MAP_ROUTE19_EAST",
+      "offset": -12,
+      "direction": "down"
     }
   ],
   "object_events": [
@@ -35,7 +40,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIRD_KEEPER",
       "x": 15,
-      "y": 29,
+      "y": 32,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
@@ -49,7 +54,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_TRIATHLETE_F_LAND",
       "x": 34,
-      "y": 29,
+      "y": 32,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
       "movement_range_x": 3,
@@ -63,7 +68,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
       "x": 43,
-      "y": 29,
+      "y": 32,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
       "movement_range_x": 1,
@@ -77,7 +82,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_TRIATHLETE_F_LAND",
       "x": 38,
-      "y": 29,
+      "y": 32,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WALK_UP_AND_DOWN",
       "movement_range_x": 0,
@@ -91,7 +96,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 11,
-      "y": 23,
+      "y": 26,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -105,7 +110,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ROUGHNECK",
       "x": 23,
-      "y": 24,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -119,7 +124,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ROUGHNECK",
       "x": 24,
-      "y": 24,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -133,7 +138,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SCOUT_M",
       "x": 11,
-      "y": 30,
+      "y": 33,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -147,7 +152,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SCOUT_F",
       "x": 28,
-      "y": 30,
+      "y": 33,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -161,7 +166,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_HIKER",
       "x": 34,
-      "y": 24,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
@@ -175,7 +180,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_HIKER",
       "x": 13,
-      "y": 24,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -189,7 +194,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
       "x": 11,
-      "y": 31,
+      "y": 34,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
@@ -203,7 +208,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIRD_KEEPER",
       "x": 10,
-      "y": 24,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -217,7 +222,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIRD_KEEPER",
       "x": 44,
-      "y": 24,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -231,7 +236,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIRD_KEEPER",
       "x": 50,
-      "y": 30,
+      "y": 33,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
@@ -245,28 +250,28 @@
   "warp_events": [
     {
       "x": 2,
-      "y": 28,
+      "y": 31,
       "elevation": 3,
       "dest_map": "MAP_ROUTE15_WEST_ENTRANCE_1F",
       "dest_warp_id": "0"
     },
     {
       "x": 9,
-      "y": 28,
+      "y": 31,
       "elevation": 3,
       "dest_map": "MAP_ROUTE15_WEST_ENTRANCE_1F",
       "dest_warp_id": "2"
     },
     {
       "x": 26,
-      "y": 18,
+      "y": 21,
       "elevation": 3,
       "dest_map": "MAP_FUCHSIA_FOREST",
       "dest_warp_id": "1"
     },
     {
       "x": 27,
-      "y": 18,
+      "y": 21,
       "elevation": 3,
       "dest_map": "MAP_FUCHSIA_FOREST",
       "dest_warp_id": "0"
@@ -277,7 +282,7 @@
     {
       "type": "sign",
       "x": 25,
-      "y": 28,
+      "y": 31,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route15_EventScript_RouteSign"
@@ -285,7 +290,7 @@
     {
       "type": "sign",
       "x": 28,
-      "y": 20,
+      "y": 23,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route15_EventScript_ForestEntranceSign"
@@ -293,7 +298,7 @@
     {
       "type": "hidden_item",
       "x": 45,
-      "y": 28,
+      "y": 31,
       "elevation": 3,
       "item": "ITEM_FIRE_STONE",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE15_FIRE_STONE",

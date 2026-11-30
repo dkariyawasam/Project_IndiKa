@@ -130,9 +130,8 @@ Route19_Text_RouteSign::
     .string "FUCHSIA CITY - SEAFOAM ISLANDS$"
 
 Route19_Text_SeagallopSailorGreeting::
-    .string "Ahoy! Heading for SEAFOAM\n"
-    .string "ISLAND?\p"
-    .string "Want to sail there now?$"
+    .string "Ahoy! Where would you like\n"
+    .string "to sail?$"
 
 Route19_Text_SeagallopSailorAllAboard::
     .string "Alright, all aboard!\n"

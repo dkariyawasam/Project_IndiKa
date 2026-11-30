@@ -592,7 +592,7 @@
     {
       "id": "LAYOUT_ROUTE13",
       "name": "Route13_Layout",
-      "width": 72,
+      "width": 96,
       "height": 20,
       "border_width": 2,
       "border_height": 2,
@@ -604,8 +604,8 @@
     {
       "id": "LAYOUT_ROUTE14",
       "name": "Route14_Layout",
-      "width": 24,
-      "height": 60,
+      "width": 48,
+      "height": 74,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
@@ -617,7 +617,7 @@
       "id": "LAYOUT_ROUTE15",
       "name": "Route15_Layout",
       "width": 56,
-      "height": 37,
+      "height": 50,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
@@ -797,7 +797,7 @@
       "id": "LAYOUT_VERMILION_HARBOR",
       "name": "VermilionHarbor_Layout",
       "width": 56,
-      "height": 53,
+      "height": 50,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
@@ -2388,6 +2388,18 @@
       "secondary_tileset": "gTileset_GenericBuilding2",
       "border_filepath": "data/layouts/LavenderTown_HealingHouse/border.bin",
       "blockdata_filepath": "data/layouts/LavenderTown_HealingHouse/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE19_EAST",
+      "name": "Route19_East_Layout",
+      "width": 68,
+      "height": 24,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_FuchsiaCity",
+      "border_filepath": "data/layouts/Route19_East/border.bin",
+      "blockdata_filepath": "data/layouts/Route19_East/map.bin"
     }
   ]
 }

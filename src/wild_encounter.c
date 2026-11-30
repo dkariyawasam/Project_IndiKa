@@ -59,6 +59,9 @@ static bool8 IsCurrentMapCoastlineSandEncounterMap(void)
     if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE19)
      && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE19))
         return TRUE;
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE19_EAST)
+     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE19_EAST))
+        return TRUE;
     if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE20)
      && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE20))
         return TRUE;

@@ -11,6 +11,7 @@
 #include "field_weather.h"
 #include "constants/songs.h"
 #include "constants/maps.h"
+#include "constants/heal_locations.h"
 #include "constants/seagallop.h"
 
 #define TILESTAG_FERRY 3000
@@ -64,7 +65,8 @@ static const s8 sSeag[][4] = {
     [SEAGALLOP_ROUTE21_NORTH]   = {MAP(MAP_ROUTE21_NORTH),        0x0e, 0x0a},
     [SEAGALLOP_ROUTE21_SOUTH]   = {MAP(MAP_ROUTE21_NORTH),        0x0d, 95},
     [SEAGALLOP_SEAFOAM_ISLANDS] = {MAP(MAP_ROUTE20),              0x48, 0x0b},
-    [SEAGALLOP_ROUTE19_FUCHSIA_SHORE] = {MAP(MAP_ROUTE19),        0x0e, 0x0d}
+    [SEAGALLOP_ROUTE19_FUCHSIA_SHORE] = {MAP(MAP_ROUTE19),        0x0e, 0x0d},
+    [SEAGALLOP_ROUTE13] = {MAP(MAP_ROUTE13), 34, 17}
 };
 
 // Bitpacked array.  In the commented section, right-most bit is the
@@ -81,7 +83,8 @@ static const u16 sTravelDirectionMatrix[] = {
     [SEAGALLOP_ROUTE21_NORTH]   = 0x2,
     [SEAGALLOP_ROUTE21_SOUTH]   = 0x4,
     [SEAGALLOP_SEAFOAM_ISLANDS] = 0x8,
-    [SEAGALLOP_ROUTE19_FUCHSIA_SHORE] = 0x0000
+    [SEAGALLOP_ROUTE19_FUCHSIA_SHORE] = 1 << SEAGALLOP_ROUTE13,
+    [SEAGALLOP_ROUTE13] = 0x0000
 };
 
 static const union AnimCmd sSpriteAnims_Ferry_WB[] = {
@@ -297,12 +300,30 @@ static void Task_Seagallop_3(void)
 
     warpInfo = sSeag[gSpecialVar_0x8006];
     SetWarpDestination(warpInfo[0], warpInfo[1], -1, warpInfo[2], warpInfo[3]);
+    switch (gSpecialVar_0x8006)
+    {
+    case SEAGALLOP_ROUTE21_NORTH:
+        SetLastHealLocationWarp(HEAL_LOCATION_PALLET_TOWN);
+        break;
+    case SEAGALLOP_ROUTE21_SOUTH:
+        SetLastHealLocationWarp(HEAL_LOCATION_CINNABAR_ISLAND);
+        break;
+    case SEAGALLOP_ROUTE19_FUCHSIA_SHORE:
+        SetLastHealLocationWarp(HEAL_LOCATION_FUCHSIA_CITY);
+        break;
+    case SEAGALLOP_SEAFOAM_ISLANDS:
+    case SEAGALLOP_ROUTE13:
+        // These landings have no healer; keep the checkpoint from before this trip.
+        break;
+    }
     PlayRainStoppingSoundEffect();
     PlaySE(SE_EXIT);
     gFieldCallback = FieldCB_DefaultWarpExit;
     WarpIntoMap();
     SetMainCallback2(CB2_LoadMap);
     ResetInitialPlayerAvatarState();
+    if (gSpecialVar_0x8006 == SEAGALLOP_ROUTE13)
+        SetInitialPlayerAvatarStateWithDirection(DIR_NORTH);
     FreeFerrySpriteResources();
     Free(sBg3TilemapBuffer);
     FreeAllWindowBuffers();

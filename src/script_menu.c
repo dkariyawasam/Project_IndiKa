@@ -450,6 +450,13 @@ static const struct MenuAction sMultichoiceList_Route20Ferry[] = {
     { gOtherText_Exit }
 };
 
+static const u8 sText_Route13[] = _("ROUTE 13");
+static const struct MenuAction sMultichoiceList_Route19Ferry[] = {
+    { sText_SeafoamIsland },
+    { sText_Route13 },
+    { gOtherText_Exit }
+};
+
 static const struct MenuAction sMultichoiceList_62[] = {
     { gText_Multichoice_Empty1 },
     { gText_Multichoice_Empty2 },
@@ -543,6 +550,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_62]                                         = MULTICHOICE(sMultichoiceList_62),
     [MULTICHOICE_JOIN_OR_LEAD]                               = MULTICHOICE(sMultichoiceList_JoinOrLead),
     [MULTICHOICE_ROUTE21_FERRY]                              = MULTICHOICE(sMultichoiceList_Route21Ferry),
+    [MULTICHOICE_ROUTE19_FERRY] = MULTICHOICE(sMultichoiceList_Route19Ferry),
     [MULTICHOICE_ROUTE20_FERRY]                              = MULTICHOICE(sMultichoiceList_Route20Ferry),
     [MULTICHOICE_LEFT_RIGHT]                                 = MULTICHOICE(sMultichoiceList_LeftRight),
     [MULTICHOICE_HEAL_CHECK_FRIENDSHIP_CANCEL]               = MULTICHOICE(sMultichoiceList_HealCheckFriendshipCancel),

@@ -212,6 +212,7 @@ gStdScriptsEnd::
 	.include "data/maps/Route11/scripts.inc"
 	.include "data/maps/Route12/scripts.inc"
 	.include "data/maps/Route13/scripts.inc"
+	.include "data/maps/Route19_East/scripts.inc"
 	.include "data/maps/Route14/scripts.inc"
 	.include "data/maps/Route15/scripts.inc"
 	.include "data/maps/Route16/scripts.inc"
@@ -788,6 +789,8 @@ Text_MoveCanOnlyBeLearnedOnce::
 	.string "once. Is that okay?$"
 
 EventScript_ResetAllMapFlags::
+	setflag FLAG_ROUTE13_LAYOUT_UPDATED
+	setflag FLAG_ROUTE14_COAST_UPDATED
 	setflag FLAG_HIDE_OAK_IN_HIS_LAB
 	setflag FLAG_HIDE_OAK_IN_PALLET_TOWN
 	setflag FLAG_HIDE_BILL_HUMAN_SEA_COTTAGE
@@ -803,6 +806,8 @@ EventScript_ResetAllMapFlags::
 	setflag FLAG_HIDE_ROUTE20_SAILOR
 	setflag FLAG_HIDE_ROUTE19_SEAGALLOP
 	setflag FLAG_HIDE_ROUTE19_SAILOR
+	setflag FLAG_HIDE_ROUTE13_SEAGALLOP
+	setflag FLAG_HIDE_ROUTE13_SAILOR
 	setflag FLAG_HIDE_LORELEI_IN_HER_HOUSE
 	setflag FLAG_HIDE_SAFFRON_FAN_CLUB_BLACK_BELT
 	setflag FLAG_HIDE_SAFFRON_FAN_CLUB_ELECTRICIAN

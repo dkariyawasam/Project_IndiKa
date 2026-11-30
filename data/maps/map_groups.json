@@ -182,7 +182,9 @@
     "Route22",
     "Route23",
     "Route24",
-    "Route25"
+    "Route25",
+    "Route19_East",
+    "Route13_South"
   ],
   "gMapGroup_IndoorPallet": [
     "PalletTown_PlayersHouse_1F",
@@ -351,6 +353,10 @@
     "Route12_FishingHouse": {
       "id": "MAP_ROUTE12_FISHING_HOUSE",
       "redirect": "Route12"
+    },
+    "Route13_South": {
+      "id": "MAP_ROUTE13_SOUTH",
+      "redirect": "Route14"
     },
     "Route16_House": {
       "id": "MAP_ROUTE16_HOUSE",

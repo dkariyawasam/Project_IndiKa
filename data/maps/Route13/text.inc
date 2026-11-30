@@ -124,3 +124,12 @@ Route13_Text_RobertPostBattle::
 Route13_Text_RouteSign::
     .string "ROUTE 13\n"
     .string "North to SILENCE BRIDGE$"
+
+Route13_Text_SeagallopSailorGreeting::
+	.string "Ahoy! This ferry sails to\n"
+	.string "FUCHSIA CITY.\p"
+	.string "Want to come aboard?$"
+
+Route13_Text_WestSign::
+	.string "ROUTE 13\n"
+	.string "South to ROUTE 14 and FUCHSIA CITY$"

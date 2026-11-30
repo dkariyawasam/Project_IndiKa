@@ -16,13 +16,18 @@
   "connections": [
     {
       "map": "MAP_ROUTE15",
-      "offset": 23,
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE19_EAST",
+      "offset": 50,
       "direction": "left"
     },
     {
       "map": "MAP_ROUTE13",
       "offset": 0,
-      "direction": "right"
+      "direction": "up"
     }
   ],
   "object_events": [
@@ -30,7 +35,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
       "x": 7,
-      "y": 37,
+      "y": 17,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
@@ -44,7 +49,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIRD_KEEPER",
       "x": 18,
-      "y": 35,
+      "y": 15,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 2,
@@ -58,7 +63,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
       "x": 7,
-      "y": 31,
+      "y": 11,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
@@ -70,23 +75,9 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_BIRD_KEEPER",
-      "x": 7,
-      "y": 6,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT_AND_RIGHT",
-      "movement_range_x": 1,
-      "movement_range_y": 1,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "1",
-      "script": "Route14_EventScript_Carter",
-      "flag": "0"
-    },
-    {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_TRIATHLETE_F_LAND",
       "x": 18,
-      "y": 47,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 2,
@@ -100,7 +91,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SCOUT_M",
       "x": 9,
-      "y": 23,
+      "y": 3,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -112,23 +103,9 @@
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_HIKER",
-      "x": 10,
-      "y": 15,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
-      "movement_range_x": 1,
-      "movement_range_y": 1,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "3",
-      "script": "EventScript_RouteTrainer_ROUTE14_HIKER_BRICE",
-      "flag": "0"
-    },
-    {
-      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_TRIATHLETE_F_LAND",
       "x": 14,
-      "y": 50,
+      "y": 30,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WALK_UP_AND_DOWN",
       "movement_range_x": 0,
@@ -139,36 +116,13 @@
       "flag": "0"
     }
   ],
-  "warp_events": [
-    {
-      "x": 15,
-      "y": 6,
-      "elevation": 3,
-      "dest_map": "MAP_ROUTE12_NORTH_ENTRANCE_1F",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 15,
-      "y": 12,
-      "elevation": 3,
-      "dest_map": "MAP_ROUTE12_NORTH_ENTRANCE_1F",
-      "dest_warp_id": "2"
-    }
-  ],
+  "warp_events": [],
   "coord_events": [],
   "bg_events": [
     {
-      "type": "sign",
-      "x": 12,
-      "y": 12,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Route14_EventScript_RouteSign"
-    },
-    {
       "type": "hidden_item",
       "x": 9,
-      "y": 20,
+      "y": 0,
       "elevation": 3,
       "item": "ITEM_ZINC",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE14_ZINC",

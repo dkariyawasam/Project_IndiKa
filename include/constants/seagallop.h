@@ -6,4 +6,6 @@
 #define SEAGALLOP_SEAFOAM_ISLANDS          2
 #define SEAGALLOP_ROUTE19_FUCHSIA_SHORE    3
 
+#define SEAGALLOP_ROUTE13                  4
+
 #endif //GUARD_CONSTANTS_SEAGALLOP_H

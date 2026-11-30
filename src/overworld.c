@@ -296,43 +296,6 @@ static bool8 IsMap(u8 mapGroup, u8 mapNum, u16 map)
     return mapGroup == MAP_GROUP(map) && mapNum == MAP_NUM(map);
 }
 
-static bool8 IsCurrentMapInSeagallopNetwork(void)
-{
-    u8 mapGroup = gSaveBlock1Ptr->location.mapGroup;
-    u8 mapNum = gSaveBlock1Ptr->location.mapNum;
-
-    return IsMap(mapGroup, mapNum, MAP_ROUTE19)
-        || IsMap(mapGroup, mapNum, MAP_ROUTE20)
-        || IsMap(mapGroup, mapNum, MAP_ROUTE21_NORTH)
-        || IsMap(mapGroup, mapNum, MAP_ROUTE21_SOUTH)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_ISLAND)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_ISLAND_GYM)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_ISLAND_MART)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_ISLAND_POKEMON_CENTER_1F)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_ISLAND_POKEMON_CENTER_2F)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_ISLAND_POKEMON_LAB_LOUNGE)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_ISLAND_POKEMON_LAB_RESEARCH_ROOM)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM)
-        || IsMap(mapGroup, mapNum, MAP_POKEMON_MANSION_1F)
-        || IsMap(mapGroup, mapNum, MAP_POKEMON_MANSION_2F)
-        || IsMap(mapGroup, mapNum, MAP_POKEMON_MANSION_3F)
-        || IsMap(mapGroup, mapNum, MAP_POKEMON_MANSION_B1F)
-        || IsMap(mapGroup, mapNum, MAP_SEAFOAM_ISLANDS_1F)
-        || IsMap(mapGroup, mapNum, MAP_SEAFOAM_ISLANDS_B1F)
-        || IsMap(mapGroup, mapNum, MAP_SEAFOAM_ISLANDS_B2F)
-        || IsMap(mapGroup, mapNum, MAP_SEAFOAM_ISLANDS_B3F)
-        || IsMap(mapGroup, mapNum, MAP_SEAFOAM_ISLANDS_B4F)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_VOLCANO_1F)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_VOLCANO_LEFT_CORRIDOR_1F)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_VOLCANO_RIGHT_CORRIDOR_1F)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_VOLCANO_LEFT_CORRIDOR_2F)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_VOLCANO_RIGHT_CORRIDOR_2F)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_VOLCANO_3F)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_VOLCANO_LEFT_CORRIDOR_3F)
-        || IsMap(mapGroup, mapNum, MAP_CINNABAR_VOLCANO_RIGHT_CORRIDOR_3F);
-}
-
 static void HideAllSeagallopDocks(void)
 {
     FlagSet(FLAG_HIDE_ROUTE21_NORTH_SEAGALLOP);
@@ -343,6 +306,8 @@ static void HideAllSeagallopDocks(void)
     FlagSet(FLAG_HIDE_ROUTE20_SAILOR);
     FlagSet(FLAG_HIDE_ROUTE19_SEAGALLOP);
     FlagSet(FLAG_HIDE_ROUTE19_SAILOR);
+    FlagSet(FLAG_HIDE_ROUTE13_SEAGALLOP);
+    FlagSet(FLAG_HIDE_ROUTE13_SAILOR);
 }
 
 static void ShowSeagallopDock(u16 ferryFlag, u16 sailorFlag)
@@ -357,14 +322,13 @@ static void RecallSeagallopToWhiteoutRespawnPoint(void)
     u8 mapGroup = sWarpDestination.mapGroup;
     u8 mapNum = sWarpDestination.mapNum;
 
-    if (!IsCurrentMapInSeagallopNetwork())
-        return;
-
+    // Recall from any map, including areas reached on foot after leaving the ferry.
     if (IsMap(mapGroup, mapNum, MAP_CINNABAR_ISLAND_POKEMON_CENTER_1F))
         ShowSeagallopDock(FLAG_HIDE_ROUTE21_SOUTH_SEAGALLOP, FLAG_HIDE_ROUTE21_SOUTH_SAILOR);
     else if (IsMap(mapGroup, mapNum, MAP_FUCHSIA_CITY_POKEMON_CENTER_1F))
         ShowSeagallopDock(FLAG_HIDE_ROUTE19_SEAGALLOP, FLAG_HIDE_ROUTE19_SAILOR);
     else
+        // Checkpoints without a local ferry dock use the Pallet landing.
         ShowSeagallopDock(FLAG_HIDE_ROUTE21_NORTH_SEAGALLOP, FLAG_HIDE_ROUTE21_NORTH_SAILOR);
 }
 
@@ -669,6 +633,11 @@ static void MigrateRetiredMapLocation(void)
     s16 x, y;
     switch (oldMap)
     {
+    case MAP_ROUTE13_SOUTH:
+        target = MAP_ROUTE14;
+        x = gSaveBlock1Ptr->pos.x + 24;
+        y = gSaveBlock1Ptr->pos.y;
+        break;
     case MAP_ROUTE12_FISHING_HOUSE:
         target = MAP_ROUTE12; x = 12; y = 86;
         break;
@@ -1007,7 +976,7 @@ void ResetInitialPlayerAvatarState(void)
     sInitialPlayerAvatarState.hasDirectionSet = FALSE;
 }
 
-static void SetInitialPlayerAvatarStateWithDirection(u8 dirn)
+void SetInitialPlayerAvatarStateWithDirection(u8 dirn)
 {
     sInitialPlayerAvatarState.direction = dirn;
     sInitialPlayerAvatarState.transitionFlags = PLAYER_AVATAR_FLAG_ON_FOOT;
@@ -1868,8 +1837,98 @@ static void FieldCB_ShowMapNameOnContinue(void)
     FieldCB_WarpExitFadeFromBlack();
 }
 
+static bool8 MigrateRoute13Warp(struct WarpData *warp)
+{
+    if (IsMap(warp->mapGroup, warp->mapNum, MAP_ROUTE13))
+    {
+        if (warp->x >= 0)
+            warp->x += 24;
+        return TRUE;
+    }
+    if (IsMap(warp->mapGroup, warp->mapNum, MAP_ROUTE14))
+    {
+        // Both former Route 14 gate entrances are now on Route 13.
+        if (warp->warpId >= 0 || (warp->y >= 0 && warp->y < 20))
+        {
+            warp->mapGroup = MAP_GROUP(MAP_ROUTE13);
+            warp->mapNum = MAP_NUM(MAP_ROUTE13);
+        }
+        else if (warp->y >= 20)
+        {
+            warp->y -= 20;
+        }
+        return TRUE;
+    }
+    return FALSE;
+}
+
+static bool8 MigrateRoute14CoastWarp(struct WarpData *warp)
+{
+    if (IsMap(warp->mapGroup, warp->mapNum, MAP_ROUTE13_SOUTH))
+    {
+        warp->mapGroup = MAP_GROUP(MAP_ROUTE14);
+        warp->mapNum = MAP_NUM(MAP_ROUTE14);
+        if (warp->x >= 0)
+            warp->x += 24;
+        return TRUE;
+    }
+    if (IsMap(warp->mapGroup, warp->mapNum, MAP_ROUTE19_EAST) && warp->x >= 68)
+    {
+        warp->mapGroup = MAP_GROUP(MAP_ROUTE14);
+        warp->mapNum = MAP_NUM(MAP_ROUTE14);
+        warp->x -= 68;
+        if (warp->y >= 0)
+            warp->y += 50;
+        return TRUE;
+    }
+    return FALSE;
+}
+
+static bool8 MigrateCoastalWarp(struct WarpData *warp, bool8 updateRoute13, bool8 updateRoute14)
+{
+    bool8 moved = FALSE;
+
+    if (updateRoute13)
+        moved = MigrateRoute13Warp(warp);
+    if (updateRoute14)
+        moved |= MigrateRoute14CoastWarp(warp);
+    return moved;
+}
+
+static bool8 MigrateCoastalSaveLocation(void)
+{
+    struct WarpData current;
+    bool8 moved;
+    bool8 updateRoute13 = !FlagGet(FLAG_ROUTE13_LAYOUT_UPDATED);
+    bool8 updateRoute14 = !FlagGet(FLAG_ROUTE14_COAST_UPDATED);
+
+    if (!updateRoute13 && !updateRoute14)
+        return FALSE;
+
+    current = gSaveBlock1Ptr->location;
+    current.x = gSaveBlock1Ptr->pos.x;
+    current.y = gSaveBlock1Ptr->pos.y;
+    current.warpId = WARP_ID_NONE;
+    moved = MigrateCoastalWarp(&current, updateRoute13, updateRoute14);
+    if (moved)
+    {
+        gSaveBlock1Ptr->location = current;
+        gSaveBlock1Ptr->pos.x = current.x;
+        gSaveBlock1Ptr->pos.y = current.y;
+        gSaveBlock1Ptr->mapLayoutId = Overworld_GetMapHeaderByGroupAndId(current.mapGroup, current.mapNum)->mapLayoutId;
+    }
+    MigrateCoastalWarp(&gSaveBlock1Ptr->continueGameWarp, updateRoute13, updateRoute14);
+    MigrateCoastalWarp(&gSaveBlock1Ptr->dynamicWarp, updateRoute13, updateRoute14);
+    MigrateCoastalWarp(&gSaveBlock1Ptr->escapeWarp, updateRoute13, updateRoute14);
+    FlagSet(FLAG_ROUTE13_LAYOUT_UPDATED);
+    FlagSet(FLAG_ROUTE14_COAST_UPDATED);
+    return moved;
+}
+
 void CB2_ContinueSavedGame(void)
 {
+    bool8 movedCoastalSave = MigrateCoastalSaveLocation();
+
     RemoveRetiredItemsFromSave();
     FieldClearVBlankHBlankCallbacks();
     StopMapMusic();
@@ -1889,6 +1948,14 @@ void CB2_ContinueSavedGame(void)
     {
         ClearContinueGameWarpStatus();
         SetWarpDestinationToContinueGameWarp();
+        WarpIntoMap();
+        SetMainCallback2(CB2_LoadMap);
+    }
+    else if (movedCoastalSave)
+    {
+        // Reload terrain and objects instead of restoring the old map snapshot.
+        SetWarpDestination(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum,
+                           WARP_ID_NONE, gSaveBlock1Ptr->pos.x, gSaveBlock1Ptr->pos.y);
         WarpIntoMap();
         SetMainCallback2(CB2_LoadMap);
     }

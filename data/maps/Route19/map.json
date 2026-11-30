@@ -23,6 +23,11 @@
       "map": "MAP_ROUTE20",
       "offset": 40,
       "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE19_EAST",
+      "offset": 0,
+      "direction": "right"
     }
   ],
   "object_events": [

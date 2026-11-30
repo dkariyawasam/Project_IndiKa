@@ -26,9 +26,30 @@ Route19_EventScript_SeagallopSailor::
 	lock
 	faceplayer
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-	msgbox Route19_Text_SeagallopSailorGreeting, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, Route19_EventScript_SailToSeafoam
+	message Route19_Text_SeagallopSailorGreeting
+	waitmessage
+	multichoice 17, 5, MULTICHOICE_ROUTE19_FERRY, FALSE
+	switch VAR_RESULT
+	case 0, Route19_EventScript_SailToSeafoam
+	case 1, Route19_EventScript_SailToRoute13
+	case 2, Route19_EventScript_CancelSail
+	case SCR_MENU_CANCEL, Route19_EventScript_CancelSail
+	end
+
+Route19_EventScript_CancelSail::
 	release
+	end
+
+Route19_EventScript_SailToRoute13::
+	msgbox Route19_Text_SeagallopSailorAllAboard
+	setflag FLAG_HIDE_ROUTE19_SEAGALLOP
+	setflag FLAG_HIDE_ROUTE19_SAILOR
+	clearflag FLAG_HIDE_ROUTE13_SEAGALLOP
+	clearflag FLAG_HIDE_ROUTE13_SAILOR
+	setvar VAR_MAP_SCENE_ROUTE13_FERRY, 1
+	setvar VAR_0x8004, SEAGALLOP_ROUTE19_FUCHSIA_SHORE
+	setvar VAR_0x8006, SEAGALLOP_ROUTE13
+	goto EventScript_SetSail
 	end
 
 Route19_EventScript_SailToSeafoam::

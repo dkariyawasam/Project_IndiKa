@@ -252,10 +252,10 @@
 #define FLAG_RESEARCH_REVIVED_KABUTO               0x0F4
 #define FLAG_RESEARCH_REVIVED_OMANYTE               0x0F5
 #define FLAG_RESEARCH_REVIVED_AERODACTYL               0x0F6
-#define FLAG_0x0F7               0x0F7
-#define FLAG_0x0F8               0x0F8
-#define FLAG_0x0F9               0x0F9
-#define FLAG_0x0FA               0x0FA
+#define FLAG_HIDE_ROUTE13_SEAGALLOP 0x0F7
+#define FLAG_HIDE_ROUTE13_SAILOR    0x0F8
+#define FLAG_ROUTE13_LAYOUT_UPDATED 0x0F9
+#define FLAG_ROUTE14_COAST_UPDATED 0x0FA
 #define FLAG_0x0FB               0x0FB
 #define FLAG_0x0FC               0x0FC
 #define FLAG_0x0FD               0x0FD

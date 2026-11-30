@@ -74,6 +74,8 @@
 
 #define MULTICHOICE_ROCKET_BOARD                              78
 
+#define MULTICHOICE_ROUTE19_FERRY                              79
+
 #define MULTICHOICE_NONE                                      255
 
 #define LISTMENU_BADGES                    0
