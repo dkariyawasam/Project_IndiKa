@@ -1,13 +1,9 @@
-// Legacy trainer display and e-Reader compatibility; the Tower challenge is retired.
+// e-Reader trainer compatibility and legacy special-battle callbacks.
 #include "global.h"
-#include "battle_tower.h"
-#include "random.h"
+#include "ereader_trainer.h"
 #include "text.h"
 #include "event_data.h"
-#include "string_util.h"
-#include "battle_message.h"
 #include "data.h"
-#include "pokedex.h"
 #include "overworld.h"
 #include "battle_transition.h"
 #include "easy_chat.h"
@@ -16,88 +12,12 @@
 #include "task.h"
 #include "script.h"
 #include "battle.h"
-#include "party_menu.h"
-#include "new_game.h"
-#include "save.h"
-#include "item.h"
-#include "script_pokemon_util.h"
-#include "constants/items.h"
-#include "constants/moves.h"
-#include "constants/pokemon.h"
-#include "constants/event_objects.h"
 
 static EWRAM_DATA u16 sSpecialVar_0x8004_Copy = 0;
 
 static void PrintEReaderTrainerFarewellMessage(void);
 
-static const struct BattleTowerTrainer sBattleTowerTrainers[] =
-{
-
-};
-
-const u16 gBattleTowerBannedSpecies[] = {
-    SPECIES_MEW,
-    SPECIES_MEWTWO,
-    SPECIES_HO_OH,
-    SPECIES_LUGIA,
-    SPECIES_CELEBI,
-    0xFFFF
-};
-
-u8 GetBattleTowerTrainerFrontSpriteId(void)
-{
-    if (gSaveBlock2Ptr->battleTower.battleTowerTrainerId == BATTLE_TOWER_EREADER_TRAINER_ID)
-    {
-        return gFacilityClassToPicIndex[gSaveBlock2Ptr->battleTower.ereaderTrainer.trainerClass];
-    }
-    else if (gSaveBlock2Ptr->battleTower.battleTowerTrainerId < BATTLE_TOWER_RECORD_MIXING_TRAINER_BASE_ID)
-    {
-        return gFacilityClassToPicIndex[sBattleTowerTrainers[gSaveBlock2Ptr->battleTower.battleTowerTrainerId].trainerClass];
-    }
-    else
-    {
-        return gFacilityClassToPicIndex[gSaveBlock2Ptr->battleTower.records[gSaveBlock2Ptr->battleTower.battleTowerTrainerId - BATTLE_TOWER_RECORD_MIXING_TRAINER_BASE_ID].trainerClass];
-    }
-}
-
-u8 GetBattleTowerTrainerClassNameId(void)
-{
-    if (gSaveBlock2Ptr->battleTower.battleTowerTrainerId == BATTLE_TOWER_EREADER_TRAINER_ID)
-    {
-        return gFacilityClassToTrainerClass[gSaveBlock2Ptr->battleTower.ereaderTrainer.trainerClass];
-    }
-    else if (gSaveBlock2Ptr->battleTower.battleTowerTrainerId >= BATTLE_TOWER_RECORD_MIXING_TRAINER_BASE_ID)
-    {
-        return gFacilityClassToTrainerClass[gSaveBlock2Ptr->battleTower.records[gSaveBlock2Ptr->battleTower.battleTowerTrainerId - BATTLE_TOWER_RECORD_MIXING_TRAINER_BASE_ID].trainerClass];
-    }
-    else
-    {
-        return gFacilityClassToTrainerClass[sBattleTowerTrainers[gSaveBlock2Ptr->battleTower.battleTowerTrainerId].trainerClass];
-    }
-}
-
-void GetBattleTowerTrainerName(u8 *dest)
-{
-    s32 i;
-    if (gSaveBlock2Ptr->battleTower.battleTowerTrainerId == BATTLE_TOWER_EREADER_TRAINER_ID)
-    {
-        for (i = 0; i < 7; i++)
-            dest[i] = gSaveBlock2Ptr->battleTower.ereaderTrainer.name[i];
-    }
-    else if (gSaveBlock2Ptr->battleTower.battleTowerTrainerId < BATTLE_TOWER_RECORD_MIXING_TRAINER_BASE_ID)
-    {
-        for (i = 0; i < 3; i++)
-            dest[i] = sBattleTowerTrainers[gSaveBlock2Ptr->battleTower.battleTowerTrainerId].name[i];
-    }
-    else
-    {
-        for (i = 0; i < 7; i++)
-            dest[i] = gSaveBlock2Ptr->battleTower.records[gSaveBlock2Ptr->battleTower.battleTowerTrainerId - BATTLE_TOWER_RECORD_MIXING_TRAINER_BASE_ID].name[i];
-    }
-    dest[i] = EOS;
-}
-
-static void BufferBattleTowerTrainerMessage(const u16 *greeting)
+static void BufferEReaderTrainerMessage(const u16 *greeting)
 {
     s32 i;
     if (EC_DoesEasyChatStringFitOnLine(greeting, 3, 2, 18))
@@ -140,7 +60,7 @@ static void CB2_FinishEReaderBattle(void)
     SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
 }
 
-static void Task_WaitBT(u8 taskId)
+static void Task_WaitSpecialBattle(u8 taskId)
 {
     if (IsBattleTransitionDone() == TRUE)
     {
@@ -171,9 +91,9 @@ void StartSpecialBattle(void)
             SetMonData(&gSaveBlock1Ptr->playerParty[i], MON_DATA_HELD_ITEM, &heldItem);
         }
 
-        CreateTask(Task_WaitBT, 1);
+        CreateTask(Task_WaitSpecialBattle, 1);
         PlayMapChosenOrBattleBGM(0);
-        transition = BattleSetup_GetBattleTowerBattleTransition();
+        transition = BattleSetup_GetSpecialBattleTransition();
         BattleTransition_StartOnField(transition);
         break;
     case 2: // e-reader trainer battle
@@ -185,16 +105,13 @@ void StartSpecialBattle(void)
         gBattleTypeFlags = (BATTLE_TYPE_EREADER_TRAINER | BATTLE_TYPE_TRAINER);
         gTrainerBattleOpponent_A = 0;
 
-        CreateTask(Task_WaitBT, 1);
+        CreateTask(Task_WaitSpecialBattle, 1);
         PlayMapChosenOrBattleBGM(0);
-        transition = BattleSetup_GetBattleTowerBattleTransition();
+        transition = BattleSetup_GetSpecialBattleTransition();
         BattleTransition_StartOnField(transition);
         break;
     }
 }
-
-// This is a leftover debugging function that is used to populate the E-Reader
-// trainer with the player's current data.
 
 u8 GetEreaderTrainerFrontSpriteId(void)
 {
@@ -257,7 +174,7 @@ void ClearEReaderTrainer(struct BattleTowerEReaderTrainer *ereaderTrainer)
 
 void BufferEReaderTrainerGreeting(void)
 {
-    BufferBattleTowerTrainerMessage(gSaveBlock2Ptr->battleTower.ereaderTrainer.greeting);
+    BufferEReaderTrainerMessage(gSaveBlock2Ptr->battleTower.ereaderTrainer.greeting);
 }
 
 static void PrintEReaderTrainerFarewellMessage(void)
@@ -265,7 +182,7 @@ static void PrintEReaderTrainerFarewellMessage(void)
     if (gBattleOutcome == B_OUTCOME_DREW)
         gStringVar4[0] = EOS;
     else if (gBattleOutcome == B_OUTCOME_WON)
-        BufferBattleTowerTrainerMessage(gSaveBlock2Ptr->battleTower.ereaderTrainer.farewellPlayerWon);
+        BufferEReaderTrainerMessage(gSaveBlock2Ptr->battleTower.ereaderTrainer.farewellPlayerWon);
     else
-        BufferBattleTowerTrainerMessage(gSaveBlock2Ptr->battleTower.ereaderTrainer.farewellPlayerLost);
+        BufferEReaderTrainerMessage(gSaveBlock2Ptr->battleTower.ereaderTrainer.farewellPlayerLost);
 }

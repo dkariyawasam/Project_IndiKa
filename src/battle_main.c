@@ -3691,7 +3691,7 @@ static void HandleEndTurn_BattleWon(void)
     {
         BattleStopLowHpSound();
         PlayBGM(MUS_VICTORY_TRAINER);
-        gBattlescriptCurrInstr = BattleScript_BattleTowerTrainerBattleWon;
+        gBattlescriptCurrInstr = BattleScript_EReaderTrainerBattleWon;
     }
     else if (gBattleTypeFlags & BATTLE_TYPE_TRAINER && !(gBattleTypeFlags & BATTLE_TYPE_LINK))
     {

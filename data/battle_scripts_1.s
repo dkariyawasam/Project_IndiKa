@@ -2972,24 +2972,6 @@ BattleScript_RivalBattleLostSkipMonRecall::
 	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, 2, BattleScript_LocalBattleLostPrintWhiteOut
 	end2
 
-BattleScript_BattleTowerLost::
-	getbattlersforrecall
-	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, 0, BattleScript_BattleTowerLostLostSkipMonRecall
-	printfromtable gDoubleBattleRecallStrings
-	waitmessage B_WAIT_TIME_LONG
-	returnopponentmon1toball
-	waitstate
-	returnopponentmon2toball
-	waitstate
-BattleScript_BattleTowerLostLostSkipMonRecall::
-	trainerslidein BS_ATTACKER
-	waitstate
-	printstring STRINGID_TRAINER1WINTEXT
-	jumpifnotbattletype BATTLE_TYPE_DOUBLE, BattleScript_BattleTowerLostLostSkipDouble
-	printstring STRINGID_TRAINER2WINTEXT
-BattleScript_BattleTowerLostLostSkipDouble::
-	end2
-
 BattleScript_LinkBattleWonOrLost::
 	printstring STRINGID_BATTLEEND
 	waitmessage B_WAIT_TIME_LONG
@@ -2997,14 +2979,14 @@ BattleScript_LinkBattleWonOrLost::
 	waitmessage B_WAIT_TIME_LONG
 	end2
 
-BattleScript_BattleTowerTrainerBattleWon::
+BattleScript_EReaderTrainerBattleWon::
 	printstring STRINGID_PLAYERDEFEATEDTRAINER1
 	trainerslidein BS_ATTACKER
 	waitstate
 	printstring STRINGID_TRAINER1LOSETEXT
-	jumpifnotbattletype BATTLE_TYPE_DOUBLE, BattleScript_BattleTowerEtcTrainerBattleWonSkipText
+	jumpifnotbattletype BATTLE_TYPE_DOUBLE, BattleScript_EReaderTrainerBattleWonSkipText
 	printstring STRINGID_TRAINER2LOSETEXT
-BattleScript_BattleTowerEtcTrainerBattleWonSkipText::
+BattleScript_EReaderTrainerBattleWonSkipText::
 	pickup
 	end2
 
