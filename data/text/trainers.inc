@@ -631,8 +631,8 @@ Route20_Text_LuisRematchIntro::
 	.string "warm-up battle!$"
 
 Route20_Text_IreneRematchIntro::
-	.string "SEAFOAM is still my turn marker.\p"
-	.string "Try to keep pace this time!$"
+    .string "The pier is still my turn marker.\p"
+    .string "Try to keep pace this time!$"
 
 Route20_Text_DeanRematchIntro::
 	.string "My open-water form is sharper\n"
@@ -640,9 +640,9 @@ Route20_Text_DeanRematchIntro::
 	.string "Route 20 keeps improving me!$"
 
 Route20_Text_DarrinRematchIntro::
-	.string "The water near SEAFOAM still\n"
-	.string "bites back.\p"
-	.string "So let's bite back harder!$"
+    .string "The current along ROUTE 14\n"
+    .string "still bites back.\p"
+    .string "So let's bite back harder!$"
 
 Route20_Text_RogerRematchIntro::
 	.string "The ferry lane is clear.\p"

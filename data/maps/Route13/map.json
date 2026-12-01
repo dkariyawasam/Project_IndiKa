@@ -195,6 +195,20 @@
       "trainer_sight_or_berry_tree_id": "3",
       "script": "EventScript_RouteTrainer_ROUTE14_HIKER_BRICE",
       "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_TRIATHLETE_F_WATER",
+      "x": 40,
+      "y": 17,
+      "elevation": 1,
+      "movement_type": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "WatersEdge_EventScript_HarborTriathleteSkye",
+      "flag": "0"
     }
   ],
   "warp_events": [

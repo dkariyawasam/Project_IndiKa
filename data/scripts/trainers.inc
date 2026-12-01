@@ -6121,13 +6121,19 @@ WatersEdge_EventScript_HarborTriathleteRory_Text_Defeat::
 WatersEdge_EventScript_HarborTriathleteRory_Text_PostBattle::
 	.string "I measure progress by what I\nhave left at the finish, not how\pI feel at the start.$"
 WatersEdge_EventScript_HarborTriathleteSkye_Text_Intro::
-	.string "I practise changing from a swim\nto a run. The first few steps\palways feel strange!$"
+    .string "I practise changing from a swim\n"
+    .string "to a run near the pier.\p"
+    .string "The first few steps feel strange!$"
+
 WatersEdge_EventScript_HarborTriathleteSkye_Text_RematchIntro::
 	.string "Shoes ready, breath steady. This\ntransition includes a battle!$"
 WatersEdge_EventScript_HarborTriathleteSkye_Text_Defeat::
 	.string "You caught me in transition!$"
 WatersEdge_EventScript_HarborTriathleteSkye_Text_PostBattle::
-	.string "I lay out my shoes before\nswimming. Finding them shouldn't\pbe the hardest part of training.$"
+    .string "I leave my shoes on shore before\n"
+    .string "swimming. Finding them should\p"
+    .string "be the easy part of training!$"
+
 WatersEdge_EventScript_HarborTuberKai_Text_Intro::
 	.string "My float keeps bobbing when the\nships go by! Can your team stay\psteady?$"
 WatersEdge_EventScript_HarborTuberKai_Text_RematchIntro::

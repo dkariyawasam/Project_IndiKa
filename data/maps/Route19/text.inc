@@ -48,7 +48,7 @@ Route19_Text_DouglasPostBattle::
     .string "yonder!$"
 
 Route19_Text_DavidIntro::
-    .string "I tried diving near the rocks,\n"
+    .string "I tried diving near these rocks,\n"
     .string "but the current shoved me back.\p"
     .string "Battling on the surface is safer.$"
 
@@ -112,8 +112,8 @@ Route19_Text_AxlePostBattle::
     .string "Glub, glub…$"
 
 Route19_Text_ConnieIntro::
-    .string "I swam down from FUCHSIA with\n"
-    .string "my friends.\p"
+    .string "I followed the shore east from\n"
+    .string "FUCHSIA with my friends.\p"
     .string "I'm tired, but not done!$"
 
 Route19_Text_ConnieDefeat::

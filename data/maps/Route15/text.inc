@@ -54,7 +54,7 @@ Route15_Text_ChesterPostBattle::
     .string "different near the trees.$"
 
 Route15_Text_GraceIntro::
-    .string "I use this long road for finishing\n"
+    .string "I use this beach for finishing\n"
     .string "sprints.\p"
     .string "Don't blink when I take off!$"
 
@@ -62,9 +62,9 @@ Route15_Text_GraceDefeat::
     .string "You had the faster finish!$"
 
 Route15_Text_GracePostBattle::
-    .string "The final run into FUCHSIA feels\n"
-    .string "great when your breathing is\l"
-    .string "steady.$"
+    .string "Running on sand makes my legs\n"
+    .string "work harder than the road does.\p"
+    .string "I cool off with a swim after!$"
 
 Route15_Text_OliviaIntro::
     .string "I train where the road gets busy,\n"

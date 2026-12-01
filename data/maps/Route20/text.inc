@@ -61,10 +61,10 @@ Route20_Text_IreneDefeat::
 	.string "I missed my stroke!$"
 
 Route20_Text_IrenePostBattle::
-    .string "A triathlon route around SEAFOAM\n"
-    .string "doesn't forgive lazy turns.\p"
-    .string "The island tells you exactly\n"
-    .string "where your stamina ends.$"
+    .string "I swim north to the ROUTE 13\n"
+    .string "pier, then turn back here.\p"
+    .string "The return trip always feels\n"
+    .string "longer!$"
 
 Route20_Text_DeanIntro::
     .string "Check out my open-water form!\p"
@@ -79,8 +79,8 @@ Route20_Text_DeanPostBattle::
     .string "handle cross-currents too.$"
 
 Route20_Text_DarrinIntro::
-    .string "The water near SEAFOAM bites back.\n"
-    .string "That's why I like it!\p"
+    .string "The current along ROUTE 14\n"
+    .string "bites back.\p"
     .string "Let's see if you bite back too.$"
 
 Route20_Text_DarrinDefeat::
