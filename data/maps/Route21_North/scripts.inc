@@ -51,7 +51,7 @@ Route21_North_EventScript_SeagallopSailor::
 	end
 
 Route21_North_EventScript_SailToCinnabar::
-	msgbox Route21_North_Text_SeagallopSailorAllAboard
+	msgbox Seagallop_Text_AllAboard
 	setflag FLAG_HIDE_ROUTE21_NORTH_SEAGALLOP
 	setflag FLAG_HIDE_ROUTE21_NORTH_SAILOR
 	clearflag FLAG_HIDE_ROUTE21_SOUTH_SEAGALLOP
@@ -86,7 +86,7 @@ Route21_South_EventScript_SeagallopSailor::
 	lock
 	faceplayer
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-	message Route21_South_Text_SeagallopSailorDestination
+	message Seagallop_Text_ChooseDestination
 	waitmessage
 	multichoice 19, 5, MULTICHOICE_ROUTE21_FERRY, FALSE
 	switch VAR_RESULT
@@ -97,7 +97,7 @@ Route21_South_EventScript_SeagallopSailor::
 	end
 
 Route21_South_EventScript_SailToSeafoam::
-	msgbox Route21_South_Text_SeagallopSailorAllAboard
+	msgbox Seagallop_Text_AllAboard
 	setflag FLAG_HIDE_ROUTE21_SOUTH_SEAGALLOP
 	setflag FLAG_HIDE_ROUTE21_SOUTH_SAILOR
 	clearflag FLAG_HIDE_ROUTE20_SEAGALLOP
@@ -109,7 +109,7 @@ Route21_South_EventScript_SailToSeafoam::
 	end
 
 Route21_South_EventScript_SailToPallet::
-	msgbox Route21_South_Text_SeagallopSailorAllAboard
+	msgbox Seagallop_Text_AllAboard
 	setflag FLAG_HIDE_ROUTE21_SOUTH_SEAGALLOP
 	setflag FLAG_HIDE_ROUTE21_SOUTH_SAILOR
 	clearflag FLAG_HIDE_ROUTE21_NORTH_SEAGALLOP

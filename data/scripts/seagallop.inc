@@ -5,3 +5,11 @@ EventScript_SetSail::
 	special DoSeagallopFerryScene
 	waitstate
 	end
+
+Seagallop_Text_ChooseDestination::
+	.string "Ahoy! Where would you like\n"
+	.string "to sail?$"
+
+Seagallop_Text_AllAboard::
+	.string "Alright, all aboard!\n"
+	.string "We set sail!$"

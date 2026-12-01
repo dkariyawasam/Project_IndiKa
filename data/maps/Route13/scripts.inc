@@ -65,7 +65,7 @@ Route13_EventScript_SeagallopSailor::
 	end
 
 Route13_EventScript_SailToFuchsia::
-	msgbox Route19_Text_SeagallopSailorAllAboard
+	msgbox Seagallop_Text_AllAboard
 	setflag FLAG_HIDE_ROUTE13_SEAGALLOP
 	setflag FLAG_HIDE_ROUTE13_SAILOR
 	clearflag FLAG_HIDE_ROUTE19_SEAGALLOP

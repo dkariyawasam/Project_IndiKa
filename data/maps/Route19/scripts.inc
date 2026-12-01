@@ -26,7 +26,7 @@ Route19_EventScript_SeagallopSailor::
 	lock
 	faceplayer
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-	message Route19_Text_SeagallopSailorGreeting
+	message Seagallop_Text_ChooseDestination
 	waitmessage
 	multichoice 17, 5, MULTICHOICE_ROUTE19_FERRY, FALSE
 	switch VAR_RESULT
@@ -41,7 +41,7 @@ Route19_EventScript_CancelSail::
 	end
 
 Route19_EventScript_SailToRoute13::
-	msgbox Route19_Text_SeagallopSailorAllAboard
+	msgbox Seagallop_Text_AllAboard
 	setflag FLAG_HIDE_ROUTE19_SEAGALLOP
 	setflag FLAG_HIDE_ROUTE19_SAILOR
 	clearflag FLAG_HIDE_ROUTE13_SEAGALLOP
@@ -53,7 +53,7 @@ Route19_EventScript_SailToRoute13::
 	end
 
 Route19_EventScript_SailToSeafoam::
-	msgbox Route19_Text_SeagallopSailorAllAboard
+	msgbox Seagallop_Text_AllAboard
 	setflag FLAG_HIDE_ROUTE19_SEAGALLOP
 	setflag FLAG_HIDE_ROUTE19_SAILOR
 	clearflag FLAG_HIDE_ROUTE20_SEAGALLOP

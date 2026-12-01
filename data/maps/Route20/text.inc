@@ -169,14 +169,6 @@ Route20_Text_SeafoamIslands::
 	.string "EAST: ROUTE 19 - FUCHSIA\n"
 	.string "NORTH: ROUTE 18$"
 
-Route20_Text_SeagallopSailorDestination::
-    .string "Ahoy! Leaving SEAFOAM ISLAND?\p"
-    .string "Where would you like to sail?$"
-
-Route20_Text_SeagallopSailorAllAboard::
-    .string "Alright, all aboard!\n"
-    .string "We set sail!$"
-
 Route20_Text_SeafoamUsedToBeVolcanic::
     .string "SEAFOAM ISLANDS used to be\n"
     .string "volcanic just like CINNABAR\l"

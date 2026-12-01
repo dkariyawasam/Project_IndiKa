@@ -126,9 +126,9 @@ Route13_Text_RouteSign::
     .string "North to SILENCE BRIDGE$"
 
 Route13_Text_SeagallopSailorGreeting::
-	.string "Ahoy! This ferry sails to\n"
-	.string "FUCHSIA CITY.\p"
-	.string "Want to come aboard?$"
+	.string "Ahoy! Heading for\n"
+	.string "FUCHSIA CITY?\p"
+	.string "Want to sail there now?$"
 
 Route13_Text_WestSign::
 	.string "ROUTE 13\n"

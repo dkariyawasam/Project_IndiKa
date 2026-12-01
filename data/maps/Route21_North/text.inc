@@ -45,10 +45,6 @@ Route21_North_Text_SeagallopSailorGreeting::
 	.string "ISLAND?\p"
 	.string "Want to sail there now?$"
 
-Route21_North_Text_SeagallopSailorAllAboard::
-	.string "Alright, all aboard!\n"
-	.string "We set sail!$"
-
 Route21_North_Text_FerryLandingSign::
 	.string "PALLET TOWN - ROUTE 21\n"
 	.string "FERRY LANDING$"
@@ -192,15 +188,6 @@ Route21_South_Text_NicolePostBattle::
 	.string "You can feel it before you see it.\p"
 	.string "That's how you know CINNABAR is\n"
 	.string "close.$"
-
-Route21_South_Text_SeagallopSailorDestination::
-	.string "Ahoy! Leaving CINNABAR\n"
-	.string "ISLAND?\p"
-	.string "Where would you like to sail?$"
-
-Route21_South_Text_SeagallopSailorAllAboard::
-	.string "Alright, all aboard!\n"
-	.string "We set sail!$"
 
 Route21_North_Text_LilIntro::
 	.string "LIL: We're practising the swim\n"

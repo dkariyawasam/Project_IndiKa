@@ -129,14 +129,6 @@ Route19_Text_RouteSign::
     .string "SEA ROUTE 19\n"
     .string "FUCHSIA CITY - SEAFOAM ISLANDS$"
 
-Route19_Text_SeagallopSailorGreeting::
-    .string "Ahoy! Where would you like\n"
-    .string "to sail?$"
-
-Route19_Text_SeagallopSailorAllAboard::
-    .string "Alright, all aboard!\n"
-    .string "We set sail!$"
-
 Route19_Text_LiaIntro::
     .string "LIA: I'm keeping an eye on LUC.\n"
     .string "ROUTE 19's current is strong.\p"

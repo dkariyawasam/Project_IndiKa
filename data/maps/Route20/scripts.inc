@@ -26,7 +26,7 @@ Route20_EventScript_SeagallopSailor::
 	lock
 	faceplayer
 	textcolor NPC_TEXT_COLOR_NEUTRAL
-	message Route20_Text_SeagallopSailorDestination
+	message Seagallop_Text_ChooseDestination
 	waitmessage
 	multichoice 17, 5, MULTICHOICE_ROUTE20_FERRY, FALSE
 	switch VAR_RESULT
@@ -37,7 +37,7 @@ Route20_EventScript_SeagallopSailor::
 	end
 
 Route20_EventScript_SailToCinnabar::
-	msgbox Route20_Text_SeagallopSailorAllAboard
+	msgbox Seagallop_Text_AllAboard
 	setflag FLAG_HIDE_ROUTE20_SEAGALLOP
 	setflag FLAG_HIDE_ROUTE20_SAILOR
 	clearflag FLAG_HIDE_ROUTE21_SOUTH_SEAGALLOP
@@ -49,7 +49,7 @@ Route20_EventScript_SailToCinnabar::
 	end
 
 Route20_EventScript_SailToFuchsiaShore::
-	msgbox Route20_Text_SeagallopSailorAllAboard
+	msgbox Seagallop_Text_AllAboard
 	setflag FLAG_HIDE_ROUTE20_SEAGALLOP
 	setflag FLAG_HIDE_ROUTE20_SAILOR
 	clearflag FLAG_HIDE_ROUTE19_SEAGALLOP
