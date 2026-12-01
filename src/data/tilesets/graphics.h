@@ -1360,3 +1360,192 @@ const u16 gTilesetPalettes_RocketLeagueArena[][16] =
     INCBIN_U16("data/tilesets/secondary/rocket_league_arena/palettes/14.gbapal"),
     INCBIN_U16("data/tilesets/secondary/rocket_league_arena/palettes/15.gbapal"),
 };
+
+// Fuchsia town roofs share graphics with the Safari Zone.
+const u16 gTilesetPalettes_FuchsiaCityTown[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city_town/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/fuchsia_city/palettes/15.gbapal"),
+};
+
+// Cerulean roof shades use local palettes to preserve nearby routes.
+const u16 gTilesetPalettes_CeruleanCityTown[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city_town/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city_town/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city_town/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city_town/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cerulean_city/palettes/15.gbapal"),
+};
+
+// Celadon roof colours use local palettes to preserve nearby routes.
+const u16 gTilesetPalettes_CeladonCityTown[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city_town/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city_town/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city_town/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city_town/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/celadon_city/palettes/15.gbapal"),
+};
+
+// Lavender town colours remain separate from shared route palettes.
+const u16 gTilesetPalettes_LavenderTownLocal[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town_local/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town_local/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town_local/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/lavender_town/palettes/15.gbapal"),
+};
+
+// Pewter stone and roof shades remain local to the city.
+const u16 gTilesetPalettes_PewterCityTown[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city_town/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city_town/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city_town/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city_town/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/pewter_city/palettes/15.gbapal"),
+};
+
+// Viridian forest-green roofs use city-local palettes.
+const u16 gTilesetPalettes_ViridianCityTown[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city_town/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city_town/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/viridian_city/palettes/15.gbapal"),
+};
+
+// Cinnabar brick-red roofs use island-local palettes.
+const u16 gTilesetPalettes_CinnabarIslandTown[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island_town/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island_town/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/cinnabar_island/palettes/15.gbapal"),
+};
+
+// League exterior colours remain separate from Route 23.
+const u16 gTilesetPalettes_IndigoPlateauLocal[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau_local/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau_local/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/15.gbapal"),
+};
+
+// Match the League archways across the Route 23 boundary.
+const u16 gTilesetPalettes_IndigoPlateauApproach[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau_local/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/indigo_plateau/palettes/15.gbapal"),
+};
