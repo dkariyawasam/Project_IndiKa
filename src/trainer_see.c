@@ -3,6 +3,8 @@
 #include "event_object_movement.h"
 #include "field_effect.h"
 #include "field_player_avatar.h"
+#include "field_weather.h"
+#include "palette.h"
 #include "quest_log.h"
 #include "script.h"
 #include "task.h"
@@ -44,6 +46,9 @@ static void SpriteCB_TrainerIcons(struct Sprite *sprite);
 static void SetIconSpriteData(struct Sprite *sprite, u16 fldEffId, u8 spriteAnimNum);
 
 static const u16 sGfx_Emoticons[] = INCBIN_U16("graphics/misc/emoticons.4bpp");
+static const u16 sPalette_Emoticons[] = INCBIN_U16("graphics/object_events/palettes/player.gbapal");
+
+#define PAL_TAG_EMOTICONS 0x10F0
 
 // u8 func(struct ObjectEvent * trainerObj, s16 range, s16 x, s16 y)
 // range is the maximum distance the trainer can see
@@ -706,6 +711,38 @@ u8 FldEff_QuestionMarkIcon(void)
 
 static void SetIconSpriteData(struct Sprite *sprite, u16 fldEffId, u8 spriteAnimNum)
 {
+    u16 colors[16];
+    struct SpritePalette palette = {colors, PAL_TAG_EMOTICONS};
+    u8 paletteNum = IndexOfSpritePaletteTag(PAL_TAG_EMOTICONS);
+
+    // Reactions must not inherit the player's clothing colours. Share one
+    // temporary palette between bubbles, recolouring only their frame.
+    if (paletteNum == 0xFF)
+    {
+        CpuCopy16(sPalette_Emoticons, colors, sizeof(colors));
+        if (gSaveBlock2Ptr->optionsWindowFrameType == 1)
+        {
+            colors[7] = RGB(24, 14, 14);
+            colors[10] = RGB(26, 22, 22);
+        }
+        else if (gSaveBlock2Ptr->optionsWindowFrameType == 2)
+        {
+            colors[7] = RGB(17, 24, 14);
+            colors[10] = RGB(23, 26, 22);
+        }
+        paletteNum = LoadSpritePalette(&palette);
+        if (paletteNum == 0xFF)
+        {
+            // Never overwrite another sprite's palette or stall an approach.
+            DestroySprite(sprite);
+            FieldEffectActiveListRemove(fldEffId);
+            return;
+        }
+        ApplyGlobalFieldPaletteTint(paletteNum);
+        UpdateSpritePaletteWithWeather(paletteNum);
+    }
+    // FieldEffectStop releases this palette after the last bubble disappears.
+    sprite->oam.paletteNum = paletteNum;
     sprite->oam.priority = 1;
     sprite->coordOffsetEnabled = 1;
 
