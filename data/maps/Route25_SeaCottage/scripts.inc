@@ -23,6 +23,10 @@ Route25_SeaCottage_EventScript_Bill::
 	lock
 	faceplayer
 	goto_if_set FLAG_HELPED_BILL_IN_SEA_COTTAGE, Route25_SeaCottage_EventScript_PostRescue
+	applymovement LOCALID_PLAYER, Common_Movement_QuestionMark
+	waitmovement 0
+	waitfieldeffect FLDEFF_QUESTION_MARK_ICON
+	delay 12
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, Route25_SeaCottage_EventScript_BillAskForHelpMale
 	goto_if_eq VAR_RESULT, FEMALE, Route25_SeaCottage_EventScript_BillAskForHelpFemale

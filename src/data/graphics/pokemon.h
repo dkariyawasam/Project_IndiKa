@@ -2531,6 +2531,7 @@ const u8 gMonIcon_Omato[] = INCBIN_U8("graphics/pokemon/omato/icon.4bpp");
 const u8 gMonFootprint_Omato[] = INCBIN_U8("graphics/pokemon/omato/footprint.1bpp");
 
 const u32 gMonFrontPic_Omatops[] = INCBIN_U32("graphics/pokemon/omatops/front.4bpp.lz");
+const u32 gMonBackPic_Omatops[] = INCBIN_U32("graphics/pokemon/omatops/back.4bpp.lz");
 const u32 gMonPalette_Omatops[] = INCBIN_U32("graphics/pokemon/omatops/normal.gbapal.lz");
 const u32 gMonShinyPalette_Omatops[] = INCBIN_U32("graphics/pokemon/omatops/shiny.gbapal.lz");
 const u8 gMonIcon_Omatops[] = INCBIN_U8("graphics/pokemon/omatops/icon.4bpp");

@@ -30,6 +30,10 @@ MtMoon_BrockWaitingForShard::
 	end
 
 MtMoon_BrockSawHelixShard::
+	applymovement LOCALID_MTMOON_BROCK, Common_Movement_ExclamationMark
+	waitmovement 0
+	waitfieldeffect FLDEFF_EXCLAMATION_MARK_ICON
+	delay 12
 	msgbox MtMoon_Text_BrockSawHelixShard
 	giveitem_msg MtMoon_Text_BrockGaveDartShard, ITEM_DART_FOSSIL_SHARD, 1
 	msgbox MtMoon_Text_BrockReturnToGym
@@ -42,6 +46,10 @@ MtMoon_BrockSawHelixShard::
 	end
 
 MtMoon_BrockSawDomeShard::
+	applymovement LOCALID_MTMOON_BROCK, Common_Movement_ExclamationMark
+	waitmovement 0
+	waitfieldeffect FLDEFF_EXCLAMATION_MARK_ICON
+	delay 12
 	msgbox MtMoon_Text_BrockSawDomeShard
 	giveitem_msg MtMoon_Text_BrockGaveHasteShard, ITEM_HASTE_FOSSIL_SHARD, 1
 	msgbox MtMoon_Text_BrockReturnToGym

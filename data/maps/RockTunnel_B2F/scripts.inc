@@ -133,6 +133,11 @@ RockTunnel_B2F_EventScript_ChooseLeft::
 	delay 30
 	applymovement LOCALID_ROCK_TUNNEL_MISTY, RockTunnel_B2F_Movement_MistyReturnFromLeft
 	waitmovement 0
+	closemessage
+	applymovement LOCALID_ROCK_TUNNEL_MISTY, Common_Movement_X
+	waitmovement 0
+	waitfieldeffect FLDEFF_X_ICON
+	delay 12
 	msgbox RockTunnel_B2F_Text_LeftFailed
 	goto RockTunnel_B2F_EventScript_ChooseDirection
 
@@ -207,6 +212,11 @@ RockTunnel_B2F_EventScript_LowerChooseLeft::
 	waitmovement 0
 	copyobjectxytoperm LOCALID_ROCK_TUNNEL_MISTY
 	setobjectmovementtype LOCALID_ROCK_TUNNEL_MISTY, MOVEMENT_TYPE_FACE_LEFT
+	closemessage
+	applymovement LOCALID_ROCK_TUNNEL_MISTY, Common_Movement_X
+	waitmovement 0
+	waitfieldeffect FLDEFF_X_ICON
+	delay 12
 	msgbox RockTunnel_B2F_Text_LowerLeftFailed
 	release
 	end
@@ -284,11 +294,21 @@ RockTunnel_B2F_EventScript_ThirdChooseRight::
 	setobjectgfx LOCALID_ROCK_TUNNEL_MISTY, OBJ_EVENT_GFX_MISTY_WATER
 	copyobjectxytoperm LOCALID_ROCK_TUNNEL_MISTY
 	setobjectmovementtype LOCALID_ROCK_TUNNEL_MISTY, MOVEMENT_TYPE_FACE_RIGHT
+	closemessage
+	applymovement LOCALID_ROCK_TUNNEL_MISTY, Common_Movement_X
+	waitmovement 0
+	waitfieldeffect FLDEFF_X_ICON
+	delay 12
 	msgbox RockTunnel_B2F_Text_ThirdRightFailed
 	release
 	end
 
 RockTunnel_B2F_EventScript_MistyAtFinalGenerator::
+	closemessage
+	applymovement LOCALID_ROCK_TUNNEL_MISTY, Common_Movement_Smile
+	waitmovement 0
+	waitfieldeffect FLDEFF_SMILEY_FACE_ICON
+	delay 12
 	msgbox RockTunnel_B2F_Text_MistyAtFinalGenerator
 	closemessage
 	applymovement LOCALID_PLAYER, RockTunnel_B2F_Movement_PlayerMakeWayForMisty

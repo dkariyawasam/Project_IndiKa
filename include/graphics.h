@@ -940,6 +940,7 @@ extern const u32 gMonShinyPalette_Omato[];
 extern const u8 gMonIcon_Omato[];
 extern const u8 gMonFootprint_Omato[];
 extern const u32 gMonFrontPic_Omatops[];
+extern const u32 gMonBackPic_Omatops[];
 extern const u32 gMonPalette_Omatops[];
 extern const u32 gMonShinyPalette_Omatops[];
 extern const u8 gMonIcon_Omatops[];

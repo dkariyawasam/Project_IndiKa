@@ -87,6 +87,10 @@ ViridianForest_EventScript_ErikaReturnToGym::
 	end
 
 ViridianForest_EventScript_ErikaHasRoot::
+	applymovement LOCALID_VIRIDIAN_FOREST_ERIKA, Common_Movement_Smile
+	waitmovement 0
+	waitfieldeffect FLDEFF_SMILEY_FACE_ICON
+	delay 12
 	msgbox ViridianForest_Text_ErikaShownRoot
 	setvar VAR_ERIKA_TRIAL_STATE, 3
 	goto_if_unset FLAG_HIDE_CELADON_CITY_GYM_GUIDE, ViridianForest_EventScript_ErikaAskChallenge
@@ -97,6 +101,10 @@ ViridianForest_EventScript_ErikaHasRoot::
 	addobject LOCALID_VIRIDIAN_FOREST_GYM_GUIDE
 	applymovement LOCALID_VIRIDIAN_FOREST_GYM_GUIDE, ViridianForest_Movement_GymGuideArrive
 	waitmovement 0
+	applymovement LOCALID_VIRIDIAN_FOREST_GYM_GUIDE, Common_Movement_ExclamationMark
+	waitmovement 0
+	waitfieldeffect FLDEFF_EXCLAMATION_MARK_ICON
+	delay 12
 	msgbox ViridianForest_Text_GymGuideFoundErika
 
 ViridianForest_EventScript_ErikaAskChallenge::
