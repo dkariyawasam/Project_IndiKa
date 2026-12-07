@@ -2135,8 +2135,8 @@ const struct MonCoords gMonFrontPicCoords[] =
     },
     [SPECIES_KABUSTAR] =
     {
-        .size = MON_COORDS_SIZE(48, 48),
-        .y_offset = 10,
+        .size = MON_COORDS_SIZE(48, 40),
+        .y_offset = 13,
     },
     [SPECIES_KABUKNIGHT] =
     {

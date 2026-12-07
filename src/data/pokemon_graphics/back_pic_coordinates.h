@@ -761,8 +761,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_MAGIKARP_KANTONIAN] =
     {
-        .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 0,
+        .size = MON_COORDS_SIZE(56, 48),
+        .y_offset = 8,
     },
     [SPECIES_CHIKORITA] =
     {
@@ -2095,8 +2095,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_KABUSTAR] =
     {
-        .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 0,
+        .size = MON_COORDS_SIZE(40, 40),
+        .y_offset = 12,
     },
     [SPECIES_KABUKNIGHT] =
     {
@@ -2115,8 +2115,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_AEROPTERYX] =
     {
-        .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 0,
+        .size = MON_COORDS_SIZE(48, 56),
+        .y_offset = 4,
     },
     [SPECIES_PORYGON_Z] =
     {

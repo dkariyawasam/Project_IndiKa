@@ -1119,6 +1119,7 @@ const u8 gMonIcon_Mew[] = INCBIN_U8("graphics/pokemon/mew/icon.4bpp");
 const u8 gMonFootprint_Mew[] = INCBIN_U8("graphics/pokemon/mew/footprint.1bpp");
 
 const u32 gMonFrontPic_MagikarpKantonian[] = INCBIN_U32("graphics/pokemon/magikarp_kantonian/front.4bpp.lz");
+const u32 gMonBackPic_MagikarpKantonian[] = INCBIN_U32("graphics/pokemon/magikarp_kantonian/back.4bpp.lz");
 const u32 gMonPalette_MagikarpKantonian[] = INCBIN_U32("graphics/pokemon/magikarp_kantonian/normal.gbapal.lz");
 const u32 gMonShinyPalette_MagikarpKantonian[] = INCBIN_U32("graphics/pokemon/magikarp_kantonian/shiny.gbapal.lz");
 const u8 gMonIcon_MagikarpKantonian[] = INCBIN_U8("graphics/pokemon/magikarp_kantonian/icon.4bpp");
@@ -2831,9 +2832,11 @@ const u32 gMonPalette_Amunyte[] = INCBIN_U32("graphics/pokemon/amunyte/normal.gb
 
 
 const u32 gMonFrontPic_Kabustar[] = INCBIN_U32("graphics/pokemon/kabustar/front.4bpp.lz");
+const u32 gMonBackPic_Kabustar[] = INCBIN_U32("graphics/pokemon/kabustar/back.4bpp.lz");
 const u32 gMonPalette_Kabustar[] = INCBIN_U32("graphics/pokemon/kabustar/normal.gbapal.lz");
 
 const u32 gMonFrontPic_Aeropteryx[] = INCBIN_U32("graphics/pokemon/aeropteryx/front.4bpp.lz");
+const u32 gMonBackPic_Aeropteryx[] = INCBIN_U32("graphics/pokemon/aeropteryx/back.4bpp.lz");
 const u32 gMonPalette_Aeropteryx[] = INCBIN_U32("graphics/pokemon/aeropteryx/normal.gbapal.lz");
 
 const u8 gMonIcon_Kabustar[] = INCBIN_U8("graphics/pokemon/kabustar/icon.4bpp");

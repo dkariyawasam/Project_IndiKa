@@ -1000,6 +1000,7 @@ extern const u32 gMonShinyPalette_Mew[];
 extern const u8 gMonIcon_Mew[];
 extern const u8 gMonFootprint_Mew[];
 extern const u32 gMonFrontPic_MagikarpKantonian[];
+extern const u32 gMonBackPic_MagikarpKantonian[];
 extern const u32 gMonPalette_MagikarpKantonian[];
 extern const u32 gMonShinyPalette_MagikarpKantonian[];
 extern const u8 gMonIcon_MagikarpKantonian[];
@@ -4743,9 +4744,11 @@ extern const u32 gItemIcon_MarshFinder[];
 extern const u32 gItemIconPalette_MarshFinder[];
 
 extern const u32 gMonFrontPic_Kabustar[];
+extern const u32 gMonBackPic_Kabustar[];
 extern const u32 gMonPalette_Kabustar[];
 
 extern const u32 gMonFrontPic_Aeropteryx[];
+extern const u32 gMonBackPic_Aeropteryx[];
 extern const u32 gMonPalette_Aeropteryx[];
 
 extern const u8 gMonIcon_Kabustar[];
