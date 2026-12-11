@@ -2865,6 +2865,7 @@ const u8 gMonFootprint_Kinkabuto[] = INCBIN_U8("graphics/pokemon/kinkabuto/footp
 const u8 gMonFootprint_Aeropteryx[] = INCBIN_U8("graphics/pokemon/aeropteryx/footprint.1bpp");
 
 const u32 gMonFrontPic_FeebasKantonian[] = INCBIN_U32("graphics/pokemon/feebas_kantonian/front.4bpp.lz");
+const u32 gMonBackPic_FeebasKantonian[] = INCBIN_U32("graphics/pokemon/feebas_kantonian/back.4bpp.lz");
 const u32 gMonPalette_FeebasKantonian[] = INCBIN_U32("graphics/pokemon/feebas_kantonian/normal.gbapal.lz");
 
 const u32 gMonFrontPic_PonytaGalarian[] = INCBIN_U32("graphics/pokemon/ponyta_galarian/front.4bpp.lz");

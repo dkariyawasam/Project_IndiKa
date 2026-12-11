@@ -4766,6 +4766,7 @@ extern const u8 gMonIcon_Kabuknight[];
 
 extern const u8 gMonFootprint_FeebasKantonian[];
 extern const u32 gMonFrontPic_FeebasKantonian[];
+extern const u32 gMonBackPic_FeebasKantonian[];
 extern const u32 gMonPalette_FeebasKantonian[];
 
 extern const u8 gMonFootprint_Kabustar[];
