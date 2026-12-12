@@ -4760,6 +4760,7 @@ extern const u8 gMonIcon_Kinkabuto[];
 extern const u8 gMonIcon_Aeropteryx[];
 
 extern const u32 gMonFrontPic_Kabuknight[];
+extern const u32 gMonBackPic_Kabuknight[];
 extern const u32 gMonPalette_Kabuknight[];
 
 extern const u8 gMonIcon_Kabuknight[];

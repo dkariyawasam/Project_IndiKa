@@ -2848,6 +2848,7 @@ const u8 gMonIcon_Kinkabuto[] = INCBIN_U8("graphics/pokemon/kinkabuto/icon.4bpp"
 const u8 gMonIcon_Aeropteryx[] = INCBIN_U8("graphics/pokemon/aeropteryx/icon.4bpp");
 
 const u32 gMonFrontPic_Kabuknight[] = INCBIN_U32("graphics/pokemon/kabuknight/front.4bpp.lz");
+const u32 gMonBackPic_Kabuknight[] = INCBIN_U32("graphics/pokemon/kabuknight/back.4bpp.lz");
 const u32 gMonPalette_Kabuknight[] = INCBIN_U32("graphics/pokemon/kabuknight/normal.gbapal.lz");
 
 const u8 gMonIcon_Kabuknight[] = INCBIN_U8("graphics/pokemon/kabuknight/icon.4bpp");

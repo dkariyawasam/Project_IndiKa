@@ -445,7 +445,7 @@ const struct CompressedSpriteSheet gMonBackPicTable[] =
     SPECIES_SPRITE(FROSLASS, gMonBackPic_DoubleQuestionMark),
     SPECIES_SPRITE(MAGMORTAR, gMonBackPic_Magmortar),
     SPECIES_SPRITE(KABUSTAR, gMonBackPic_Kabustar),
-    SPECIES_SPRITE(KABUKNIGHT, gMonBackPic_DoubleQuestionMark),
+    SPECIES_SPRITE(KABUKNIGHT, gMonBackPic_Kabuknight),
     SPECIES_SPRITE(AMUNYTE, gMonBackPic_DoubleQuestionMark),
     SPECIES_SPRITE(KINKABUTO, gMonBackPic_DoubleQuestionMark),
     SPECIES_SPRITE(AEROPTERYX, gMonBackPic_Aeropteryx),
