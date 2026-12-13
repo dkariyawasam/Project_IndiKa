@@ -2105,8 +2105,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_AMUNYTE] =
     {
-        .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 0,
+        .size = MON_COORDS_SIZE(56, 40),
+        .y_offset = 12,
     },
     [SPECIES_KINKABUTO] =
     {

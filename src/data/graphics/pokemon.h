@@ -2827,6 +2827,7 @@ const u32 gMonFrontPic_Kinkabuto[] = INCBIN_U32("graphics/pokemon/kinkabuto/fron
 const u32 gMonPalette_Kinkabuto[] = INCBIN_U32("graphics/pokemon/kinkabuto/normal.gbapal.lz");
 
 const u32 gMonFrontPic_Amunyte[] = INCBIN_U32("graphics/pokemon/amunyte/front.4bpp.lz");
+const u32 gMonBackPic_Amunyte[] = INCBIN_U32("graphics/pokemon/amunyte/back.4bpp.lz");
 const u32 gMonPalette_Amunyte[] = INCBIN_U32("graphics/pokemon/amunyte/normal.gbapal.lz");
 
 
