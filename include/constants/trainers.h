@@ -156,6 +156,7 @@
 #define TRAINER_PIC_ROCKET_ADMIN_PETREL   152
 #define TRAINER_PIC_BILL                  153
 #define TRAINER_PIC_ROCKET_ACE_KARDINAL   154
+#define TRAINER_PIC_ROCKET_ACE_SHION      155
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0

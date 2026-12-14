@@ -280,3 +280,6 @@ const u32 gTrainerPalette_Bill[] = INCBIN_U32("graphics/trainers/palettes/bill.g
 
 const u32 gTrainerFrontPic_RocketAceKardinal[] = INCBIN_U32("graphics/trainers/front_pics/rocket_ace_kardinal_front_pic.4bpp.lz");
 const u32 gTrainerPalette_RocketAceKardinal[] = INCBIN_U32("graphics/trainers/palettes/rocket_ace_kardinal.gbapal.lz");
+
+const u32 gTrainerFrontPic_RocketAceShion[] = INCBIN_U32("graphics/trainers/front_pics/rocket_ace_shion_front_pic.4bpp.lz");
+const u32 gTrainerPalette_RocketAceShion[] = INCBIN_U32("graphics/trainers/palettes/rocket_ace_shion.gbapal.lz");

@@ -2572,6 +2572,8 @@ extern const u32 gTrainerFrontPic_RocketAdminPetrel[];
 extern const u32 gTrainerFrontPic_Bill[];
 extern const u32 gTrainerFrontPic_RocketAceKardinal[];
 extern const u32 gTrainerPalette_RocketAceKardinal[];
+extern const u32 gTrainerFrontPic_RocketAceShion[];
+extern const u32 gTrainerPalette_RocketAceShion[];
 extern const u32 gTrainerFrontPic_RocketAdminProton[];
 
 extern const u32 gTrainerPalette_TrendsetterM[];
