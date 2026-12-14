@@ -4342,14 +4342,6 @@ extern const u32 gVsLettersGfx[];
 extern const u32 gFile_graphics_battle_transitions_vs_frame_palette[];
 extern const u32 gFile_graphics_battle_transitions_vs_frame_tilemap[];
 
-// easy_chat_3
-extern const u32 gEasyChatWindow_Gfx[];
-extern const u32 gEasyChatWindow_Tilemap[];
-extern const u32 gEasyChatWindow_Pal[];
-extern const u16 gEasyChatButtonWindow_Pal[];
-extern const u32 gEasyChatRectangleCursor_Gfx[];
-extern const u32 gEasyChatButtonWindow_Gfx[];
-extern const u32 gEasyChatMode_Gfx[];
 
 // naming_screen
 extern const u32 gNamingScreenBackground_Tilemap[];

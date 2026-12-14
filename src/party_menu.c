@@ -3383,8 +3383,25 @@ void CB2_SelectBagItemToGive(void)
     GoToBagMenu(ITEMMENULOCATION_PARTY, OPEN_BAG_LAST, CB2_GiveHoldItem);
 }
 
+static const u8 sText_MailWritingUnavailable[] = _("You can't write new MAIL here.");
+
+static void Task_MailWritingUnavailable(u8 taskId)
+{
+    if (!gPaletteFade.active)
+    {
+        DisplayPartyMenuMessage(sText_MailWritingUnavailable, FALSE);
+        gTasks[taskId].func = Task_ReturnToChooseMonAfterText;
+    }
+}
+
 void CB2_GiveHoldItem(void)
 {
+    if (ItemIsMail(gSpecialVar_ItemId))
+    {
+        InitPartyMenu(gPartyMenu.menuType, KEEP_PARTY_LAYOUT, gPartyMenu.action, TRUE, PARTY_MSG_NONE, Task_MailWritingUnavailable, gPartyMenu.exitCallback);
+        return;
+    }
+
     if (gSpecialVar_ItemId == ITEM_NONE)
     {
         InitPartyMenu(gPartyMenu.menuType, KEEP_PARTY_LAYOUT, gPartyMenu.action, TRUE, PARTY_MSG_NONE, Task_TryCreateSelectionWindow, gPartyMenu.exitCallback);
@@ -3493,11 +3510,8 @@ static void Task_WriteMailToGiveMonAfterText(u8 taskId)
 
 static void CB2_WriteMailToGiveMon(void)
 {
-    u8 mail = GetMonData(&gPlayerParty[gPartyMenu.slotId], MON_DATA_MAIL);
-
-    DoEasyChatScreen(EASY_CHAT_TYPE_MAIL,
-                     gSaveBlock1Ptr->mail[mail].words,
-                     CB2_ReturnToPartyMenuFromWritingMail);
+    gSpecialVar_Result = FALSE;
+    SetMainCallback2(CB2_ReturnToPartyMenuFromWritingMail);
 }
 
 static void CB2_ReturnToPartyMenuFromWritingMail(void)
@@ -5460,6 +5474,13 @@ void CB2_ChooseMonToGiveItem(void)
 
 static void TryGiveItemOrMailToSelectedMon(u8 taskId)
 {
+    if (ItemIsMail(gPartyMenu.bagItem))
+    {
+        DisplayPartyMenuMessage(sText_MailWritingUnavailable, FALSE);
+        gTasks[taskId].func = Task_UpdateHeldItemSpriteAndClosePartyMenu;
+        return;
+    }
+
     sPartyMenuItemId = GetMonData(&gPlayerParty[gPartyMenu.slotId], MON_DATA_HELD_ITEM);
     if (sPartyMenuItemId == ITEM_NONE)
     {
@@ -5517,11 +5538,9 @@ static void Task_UpdateHeldItemSpriteAndClosePartyMenu(u8 taskId)
 
 static void CB2_WriteMailToGiveMonFromBag(void)
 {
-    u8 mail;
-
     GiveItemToMon(&gPlayerParty[gPartyMenu.slotId], gPartyMenu.bagItem);
-    mail = GetMonData(&gPlayerParty[gPartyMenu.slotId], MON_DATA_MAIL);
-    DoEasyChatScreen(EASY_CHAT_TYPE_MAIL, gSaveBlock1Ptr->mail[mail].words, CB2_ReturnToPartyOrBagMenuFromWritingMail);
+    gSpecialVar_Result = FALSE;
+    SetMainCallback2(CB2_ReturnToPartyOrBagMenuFromWritingMail);
 }
 
 static void CB2_ReturnToPartyOrBagMenuFromWritingMail(void)

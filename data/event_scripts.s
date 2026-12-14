@@ -834,11 +834,6 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/obtain_item.inc"
 	.include "data/scripts/pc.inc"
 
-Common_ShowEasyChatScreen::
-	fadescreen FADE_TO_BLACK
-	special ShowEasyChatScreen
-	fadescreen FADE_FROM_BLACK
-	return
 
 	.include "data/scripts/surf.inc"
 	.include "data/scripts/set_gym_trainers.inc"
@@ -890,7 +885,6 @@ EventScript_HandOverItem::
 	.include "data/scripts/pokemon_league.inc"
 	.include "data/scripts/movement.inc"
 	.include "data/scripts/flavor_text.inc"
-	.include "data/scripts/questionnaire.inc"
 
 EventScript_BagItemCanBeRegistered::
 	msgbox Text_BagItemCanBeRegistered, MSGBOX_SIGN

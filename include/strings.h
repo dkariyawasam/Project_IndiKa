@@ -796,29 +796,6 @@ extern const u8 gText_EggCantBeTradedNow[];
 extern const u8 gText_OtherTrainersPkmnCantBeTraded[];
 extern const u8 gText_4Qmark[];
 
-extern const u8 gEasyChatGroupName_Pokemon[];
-extern const u8 gEasyChatGroupName_Trainer[];
-extern const u8 gEasyChatGroupName_Status[];
-extern const u8 gEasyChatGroupName_Battle[];
-extern const u8 gEasyChatGroupName_Greetings[];
-extern const u8 gEasyChatGroupName_People[];
-extern const u8 gEasyChatGroupName_Voices[];
-extern const u8 gEasyChatGroupName_Speech[];
-extern const u8 gEasyChatGroupName_Endings[];
-extern const u8 gEasyChatGroupName_Feelings[];
-extern const u8 gEasyChatGroupName_Conditions[];
-extern const u8 gEasyChatGroupName_Actions[];
-extern const u8 gEasyChatGroupName_Lifestyle[];
-extern const u8 gEasyChatGroupName_Hobbies[];
-extern const u8 gEasyChatGroupName_Time[];
-extern const u8 gEasyChatGroupName_Misc[];
-extern const u8 gEasyChatGroupName_Adjectives[];
-extern const u8 gEasyChatGroupName_Events[];
-extern const u8 gEasyChatGroupName_Move1[];
-extern const u8 gEasyChatGroupName_Move2[];
-extern const u8 gEasyChatGroupName_TrendySaying[];
-extern const u8 gEasyChatGroupName_Pokemon2[];
-extern const u8 gText_ThreeQuestionMarks[];
 
 // hall_of_fame
 extern const u8 gText_LeagueChamp[];
@@ -1248,41 +1225,6 @@ extern const u8 gText_ClearAllSaveData[];
 extern const u8 gText_ClearingData[];
 
 // easy_chat_2
-extern const u8 gText_CombineFourWordsOrPhrases[];
-extern const u8 gText_AndMakeYourProfile[];
-extern const u8 gText_MakeMessageSixPhrases[];
-extern const u8 gText_MaxTwoTwelveLetterPhrases[];
-extern const u8 gText_FindWordsThatDescribeYour[];
-extern const u8 gText_FeelingsRightNow[];
-extern const u8 gText_CombineNineWordsOrPhrases[];
-extern const u8 gText_AndMakeAMessage[];
-extern const u8 gText_ChangeJustOneWordOrPhrase[];
-extern const u8 gText_AndImproveTheBardsSong[];
-extern const u8 gText_AndFillOutTheQuestionnaire[];
-extern const u8 gText_YourProfile[];
-extern const u8 gText_YourFeelingAtTheBattlesStart[];
-extern const u8 gText_WhatYouSayIfYouWin[];
-extern const u8 gText_WhatYouSayIfYouLose[];
-extern const u8 gText_TheAnswer[];
-extern const u8 gText_TheMailMessage[];
-extern const u8 gText_TheNewSong[];
-extern const u8 gText_CombineTwoWordsOrPhrases[];
-extern const u8 gText_AndMakeATrendySaying[];
-extern const u8 gText_TheTrendySaying[];
-extern const u8 gText_IsAsShownOkay[];
-extern const u8 gText_AllTextBeingEditedWill[];
-extern const u8 gText_BeDeletedThatOkay[];
-extern const u8 gText_QuitEditing[];
-extern const u8 gText_StopGivingPkmnMail[];
-extern const u8 gText_Profile[];
-extern const u8 gText_AtTheBattlesStart[];
-extern const u8 gText_UponWinningABattle[];
-extern const u8 gText_UponLosingABattle[];
-extern const u8 gText_TheBardsSong[];
-extern const u8 gText_WhatsHipAndHappening[];
-extern const u8 gText_Interview[];
-extern const u8 gText_Questionnaire[];
-extern const u8 gText_DelAllCancelOk[];
 
 // naming_screen
 extern const u8 gText_MoveOkBack[];

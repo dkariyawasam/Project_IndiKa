@@ -588,8 +588,6 @@ static const u8 *GetMetatileInteractionScript(u8 metatileBehavior, u8 direction)
         return EventScript_NeatlyLinedUpTools;
     if (MetatileBehavior_IsPlayerFacingCableClubWirelessMonitor(metatileBehavior, direction) == TRUE)
         return CableClub_EventScript_ShowWirelessCommunicationScreen;
-    if (MetatileBehavior_IsQuestionnaire(metatileBehavior) == TRUE)
-        return EventScript_Questionnaire;
     if (MetatileBehavior_IsPlayerFacingBattleRecords(metatileBehavior, direction) == TRUE)
         return CableClub_EventScript_ShowBattleRecords;
     if (MetatileBehavior_IsIndigoPlateauSign1(metatileBehavior) == TRUE)
