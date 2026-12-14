@@ -631,12 +631,10 @@ static void CB2_InitMailView(void)
 static void BufferMailMessage(void)
 {
     u16 i;
-    u8 j = 0;
-    for (i = 0; i < sMailViewResources->messageLayout->numRows; i++)
-    {
-        ConvertEasyChatWordsToString(sMailViewResources->messageLinesBuffer[i], &sMailViewResources->mail->words[j], sMailViewResources->messageLayout->linesLayout[i].numWordsInLine, 1);
-        j += sMailViewResources->messageLayout->linesLayout[i].numWordsInLine;
-    }
+    // The legacy placeholder describes the whole message, not each old line.
+    for (i = 0; i < ARRAY_COUNT(sMailViewResources->messageLinesBuffer); i++)
+        sMailViewResources->messageLinesBuffer[i][0] = EOS;
+    ConvertEasyChatWordsToString(sMailViewResources->messageLinesBuffer[0], sMailViewResources->mail->words, MAIL_WORDS_COUNT, 1);
     if (sMailViewResources->mailArrangementType == 0)
     {
         StringCopy(StringCopy(sMailViewResources->authorNameBuffer, sMailViewResources->mail->playerName), gText_From); // ???
