@@ -4,10 +4,6 @@ ViridianCity_Mart_MapScripts::
 	.byte 0
 
 ViridianCity_Mart_OnLoad::
-	goto_if_unset FLAG_SYS_POKEDEX_GET, ViridianCity_Mart_EventScript_HideQuestionnaire
-	end
-
-ViridianCity_Mart_EventScript_HideQuestionnaire::
 	setmetatile 1, 3, METATILE_Mart_CounterMid_Top, 1
 	setmetatile 1, 4, METATILE_Mart_CounterMid_Bottom, 1
 	end

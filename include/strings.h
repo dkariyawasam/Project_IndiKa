@@ -1224,7 +1224,6 @@ extern const u8 gText_QuestLog_CeruleanCave[];
 extern const u8 gText_ClearAllSaveData[];
 extern const u8 gText_ClearingData[];
 
-// easy_chat_2
 
 // naming_screen
 extern const u8 gText_MoveOkBack[];

@@ -48,11 +48,6 @@ void WonderNews_IncrementStepCounter(void)
 {
 }
 
-u16 *GetQuestionnaireWordsPtr(void)
-{
-    return gSaveBlock1Ptr->mysteryGift.questionnaireWords;
-}
-
 u32 WonderNews_GetRewardInfo(void)
 {
     gSpecialVar_Result = 0;

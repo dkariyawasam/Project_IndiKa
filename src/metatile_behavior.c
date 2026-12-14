@@ -871,14 +871,6 @@ bool8 MetatileBehavior_IsPlayerFacingBattleRecords(u8 metatileBehavior, u8 playe
         return FALSE;
 }
 
-bool8 MetatileBehavior_IsQuestionnaire(u8 metatileBehavior)
-{
-    if (metatileBehavior == MB_QUESTIONNAIRE)
-        return TRUE;
-    else
-        return FALSE;
-}
-
 bool8 MetatileBehavior_IsIndigoPlateauSign1(u8 metatileBehavior)
 {
     if (metatileBehavior == MB_INDIGO_PLATEAU_SIGN_1)
