@@ -249,17 +249,17 @@ gCryTable::
 	cry Cry_Lugia
 	cry Cry_HoOh
 	cry Cry_Celebi
-	cry Cry_Kecleon
+	cry Cry_Unown
 	cry Cry_Roselia
-	cry Cry_Torkoal
-	cry Cry_Electrike
-	cry Cry_Manectric
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
 	cry Cry_Duskull
 	cry Cry_Unown
 	cry Cry_Wynaut
-	cry Cry_Seviper
-	cry Cry_Sharpedo
-	cry Cry_Zangoose
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
 	cry Cry_Azurill
 	cry Cry_Swablu
 	cry Cry_Altaria
@@ -279,15 +279,15 @@ gCryTable::
 	cry Cry_Unown
 	cry Cry_Pelipper
 	cry Cry_Wingull
-	cry Cry_Banette
-	cry Cry_Shuppet
-	cry Cry_Lotad
-	cry Cry_Lombre
-	cry Cry_Ludicolo
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
 	cry Cry_Seedot
 	cry Cry_Nuzleaf
 	cry Cry_Shiftry
-	cry Cry_Carvanha
+	cry Cry_Unown
 	cry Cry_Wurmple
 	cry Cry_Silcoon
 	cry Cry_Beautifly
@@ -304,29 +304,29 @@ gCryTable::
 	cry Cry_Shedinja
 	cry Cry_Makuhita
 	cry Cry_Hariyama
-	cry Cry_Nosepass
-	cry Cry_Glalie
+	cry Cry_Unown
+	cry Cry_Unown
 	cry Cry_Plusle
 	cry Cry_Minun
-	cry Cry_Surskit
-	cry Cry_Masquerain
-	cry Cry_Skitty
-	cry Cry_Delcatty
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
 	cry Cry_Gulpin
 	cry Cry_Swalot
 	cry Cry_Numel
 	cry Cry_Camerupt
 	cry Cry_Barboach
 	cry Cry_Whiscash
-	cry Cry_Corphish
-	cry Cry_Crawdaunt
+	cry Cry_Unown
+	cry Cry_Unown
 	cry Cry_Spoink
 	cry Cry_Grumpig
-	cry Cry_Trapinch
-	cry Cry_Vibrava
-	cry Cry_Flygon
-	cry Cry_Cacnea
-	cry Cry_Cacturne
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
 	cry Cry_Baltoy
 	cry Cry_Claydol
 	cry Cry_Lunatone
@@ -336,9 +336,9 @@ gCryTable::
 	cry Cry_Absol
 	cry Cry_Meditite
 	cry Cry_Medicham
-	cry Cry_Spheal
-	cry Cry_Sealeo
-	cry Cry_Walrein
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
 	cry Cry_Clamperl
 	cry Cry_Huntail
 	cry Cry_Gorebyss
@@ -346,15 +346,15 @@ gCryTable::
 	cry Cry_Cradily
 	cry Cry_Anorith
 	cry Cry_Armaldo
-	cry Cry_Beldum
-	cry Cry_Metang
-	cry Cry_Metagross
-	cry Cry_Bagon
-	cry Cry_Shelgon
-	cry Cry_Regirock
-	cry Cry_Regice
-	cry Cry_Registeel
-	cry Cry_Castform
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
 	cry Cry_Volbeat
 	cry Cry_Illumise
 	cry Cry_Poochyena
@@ -370,18 +370,18 @@ gCryTable::
 	cry Cry_Unown
 	cry Cry_Unown
 	cry Cry_Unown
-	cry Cry_Salamence
+	cry Cry_Unown
 	cry Cry_Breloom
 	cry Cry_Shroomish
 	cry Cry_Linoone
-	cry Cry_Tropius
-	cry Cry_Wailmer
+	cry Cry_Unown
+	cry Cry_Unown
 	cry Cry_Zigzagoon
 	cry Cry_Exploud
 	cry Cry_Loudred
-	cry Cry_Wailord
+	cry Cry_Unown
 	cry Cry_Whismur
-	cry Cry_Snorunt
+	cry Cry_Unown
 	cry Cry_Unown
 	cry Cry_Unown
 	cry Cry_Unown
@@ -461,11 +461,11 @@ gCryTable::
 	cry Cry_Custom_MAGIKARP_KANTONIAN
 	cry Cry_Custom_FEEBAS_KANTONIAN
 	cry Cry_Custom_PORYGON3
-	cry Cry_Custom_PICHU_ALOLAN
-	cry Cry_Custom_PIKACHU_ALOLAN
-	cry Cry_Custom_EXEGGCUTE_ALOLAN
-	cry Cry_Custom_CUBONE_ALOLAN
-	cry Cry_Custom_KOFFING_GALARIAN
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
+	cry Cry_Unown
 
 	cry Cry_Imported_PONYTA_GALARIAN
 	cry Cry_Imported_RAPIDASH_GALARIAN
@@ -730,17 +730,17 @@ gCryTable_Reverse::
 	cry_reverse Cry_Lugia
 	cry_reverse Cry_HoOh
 	cry_reverse Cry_Celebi
-	cry_reverse Cry_Kecleon
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Roselia
-	cry_reverse Cry_Torkoal
-	cry_reverse Cry_Electrike
-	cry_reverse Cry_Manectric
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Duskull
 	cry_reverse Cry_Unown
 	cry_reverse Cry_Wynaut
-	cry_reverse Cry_Seviper
-	cry_reverse Cry_Sharpedo
-	cry_reverse Cry_Zangoose
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Azurill
 	cry_reverse Cry_Swablu
 	cry_reverse Cry_Altaria
@@ -760,15 +760,15 @@ gCryTable_Reverse::
 	cry_reverse Cry_Unown
 	cry_reverse Cry_Pelipper
 	cry_reverse Cry_Wingull
-	cry_reverse Cry_Banette
-	cry_reverse Cry_Shuppet
-	cry_reverse Cry_Lotad
-	cry_reverse Cry_Lombre
-	cry_reverse Cry_Ludicolo
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Seedot
 	cry_reverse Cry_Nuzleaf
 	cry_reverse Cry_Shiftry
-	cry_reverse Cry_Carvanha
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Wurmple
 	cry_reverse Cry_Silcoon
 	cry_reverse Cry_Beautifly
@@ -785,29 +785,29 @@ gCryTable_Reverse::
 	cry_reverse Cry_Shedinja
 	cry_reverse Cry_Makuhita
 	cry_reverse Cry_Hariyama
-	cry_reverse Cry_Nosepass
-	cry_reverse Cry_Glalie
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Plusle
 	cry_reverse Cry_Minun
-	cry_reverse Cry_Surskit
-	cry_reverse Cry_Masquerain
-	cry_reverse Cry_Skitty
-	cry_reverse Cry_Delcatty
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Gulpin
 	cry_reverse Cry_Swalot
 	cry_reverse Cry_Numel
 	cry_reverse Cry_Camerupt
 	cry_reverse Cry_Barboach
 	cry_reverse Cry_Whiscash
-	cry_reverse Cry_Corphish
-	cry_reverse Cry_Crawdaunt
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Spoink
 	cry_reverse Cry_Grumpig
-	cry_reverse Cry_Trapinch
-	cry_reverse Cry_Vibrava
-	cry_reverse Cry_Flygon
-	cry_reverse Cry_Cacnea
-	cry_reverse Cry_Cacturne
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Baltoy
 	cry_reverse Cry_Claydol
 	cry_reverse Cry_Lunatone
@@ -817,9 +817,9 @@ gCryTable_Reverse::
 	cry_reverse Cry_Absol
 	cry_reverse Cry_Meditite
 	cry_reverse Cry_Medicham
-	cry_reverse Cry_Spheal
-	cry_reverse Cry_Sealeo
-	cry_reverse Cry_Walrein
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Clamperl
 	cry_reverse Cry_Huntail
 	cry_reverse Cry_Gorebyss
@@ -827,15 +827,15 @@ gCryTable_Reverse::
 	cry_reverse Cry_Cradily
 	cry_reverse Cry_Anorith
 	cry_reverse Cry_Armaldo
-	cry_reverse Cry_Beldum
-	cry_reverse Cry_Metang
-	cry_reverse Cry_Metagross
-	cry_reverse Cry_Bagon
-	cry_reverse Cry_Shelgon
-	cry_reverse Cry_Regirock
-	cry_reverse Cry_Regice
-	cry_reverse Cry_Registeel
-	cry_reverse Cry_Castform
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Volbeat
 	cry_reverse Cry_Illumise
 	cry_reverse Cry_Poochyena
@@ -851,18 +851,18 @@ gCryTable_Reverse::
 	cry_reverse Cry_Unown
 	cry_reverse Cry_Unown
 	cry_reverse Cry_Unown
-	cry_reverse Cry_Salamence
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Breloom
 	cry_reverse Cry_Shroomish
 	cry_reverse Cry_Linoone
-	cry_reverse Cry_Tropius
-	cry_reverse Cry_Wailmer
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Zigzagoon
 	cry_reverse Cry_Exploud
 	cry_reverse Cry_Loudred
-	cry_reverse Cry_Wailord
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Whismur
-	cry_reverse Cry_Snorunt
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Unown
 	cry_reverse Cry_Unown
 	cry_reverse Cry_Unown
@@ -942,11 +942,11 @@ gCryTable_Reverse::
 	cry_reverse Cry_Custom_MAGIKARP_KANTONIAN
 	cry_reverse Cry_Custom_FEEBAS_KANTONIAN
 	cry_reverse Cry_Custom_PORYGON3
-	cry_reverse Cry_Custom_PICHU_ALOLAN
-	cry_reverse Cry_Custom_PIKACHU_ALOLAN
-	cry_reverse Cry_Custom_EXEGGCUTE_ALOLAN
-	cry_reverse Cry_Custom_CUBONE_ALOLAN
-	cry_reverse Cry_Custom_KOFFING_GALARIAN
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
+	cry_reverse Cry_Unown
 	cry_reverse Cry_Imported_PONYTA_GALARIAN
 	cry_reverse Cry_Imported_RAPIDASH_GALARIAN
 	cry_reverse Cry_Imported_SLOWPOKE_GALARIAN

@@ -1299,25 +1299,13 @@ Cry_HoOh::
 Cry_Celebi::
 	.incbin "sound/direct_sound_samples/cries/celebi.bin"
 
-	.align 2
-Cry_Kecleon::
-	.incbin "sound/direct_sound_samples/cries/kecleon.bin"
 
 	.align 2
 Cry_Roselia::
 	.incbin "sound/direct_sound_samples/cries/roselia.bin"
 
-	.align 2
-Cry_Torkoal::
-	.incbin "sound/direct_sound_samples/cries/torkoal.bin"
 
-	.align 2
-Cry_Electrike::
-	.incbin "sound/direct_sound_samples/cries/electrike.bin"
 
-	.align 2
-Cry_Manectric::
-	.incbin "sound/direct_sound_samples/cries/manectric.bin"
 
 	.align 2
 Cry_Duskull::
@@ -1327,17 +1315,8 @@ Cry_Duskull::
 Cry_Wynaut::
 	.incbin "sound/direct_sound_samples/cries/wynaut.bin"
 
-	.align 2
-Cry_Seviper::
-	.incbin "sound/direct_sound_samples/cries/seviper.bin"
 
-	.align 2
-Cry_Sharpedo::
-	.incbin "sound/direct_sound_samples/cries/sharpedo.bin"
 
-	.align 2
-Cry_Zangoose::
-	.incbin "sound/direct_sound_samples/cries/zangoose.bin"
 
 	.align 2
 Cry_Azurill::
@@ -1379,25 +1358,10 @@ Cry_Pelipper::
 Cry_Wingull::
 	.incbin "sound/direct_sound_samples/cries/wingull.bin"
 
-	.align 2
-Cry_Banette::
-	.incbin "sound/direct_sound_samples/cries/banette.bin"
 
-	.align 2
-Cry_Shuppet::
-	.incbin "sound/direct_sound_samples/cries/shuppet.bin"
 
-	.align 2
-Cry_Lotad::
-	.incbin "sound/direct_sound_samples/cries/lotad.bin"
 
-	.align 2
-Cry_Lombre::
-	.incbin "sound/direct_sound_samples/cries/lombre.bin"
 
-	.align 2
-Cry_Ludicolo::
-	.incbin "sound/direct_sound_samples/cries/ludicolo.bin"
 
 	.align 2
 Cry_Seedot::
@@ -1411,9 +1375,6 @@ Cry_Nuzleaf::
 Cry_Shiftry::
 	.incbin "sound/direct_sound_samples/cries/shiftry.bin"
 
-	.align 2
-Cry_Carvanha::
-	.incbin "sound/direct_sound_samples/cries/carvanha.bin"
 
 	.align 2
 Cry_Wurmple::
@@ -1479,13 +1440,7 @@ Cry_Makuhita::
 Cry_Hariyama::
 	.incbin "sound/direct_sound_samples/cries/hariyama.bin"
 
-	.align 2
-Cry_Nosepass::
-	.incbin "sound/direct_sound_samples/cries/nosepass.bin"
 
-	.align 2
-Cry_Glalie::
-	.incbin "sound/direct_sound_samples/cries/glalie.bin"
 
 	.align 2
 Cry_Plusle::
@@ -1495,21 +1450,9 @@ Cry_Plusle::
 Cry_Minun::
 	.incbin "sound/direct_sound_samples/cries/minun.bin"
 
-	.align 2
-Cry_Surskit::
-	.incbin "sound/direct_sound_samples/cries/surskit.bin"
 
-	.align 2
-Cry_Masquerain::
-	.incbin "sound/direct_sound_samples/cries/masquerain.bin"
 
-	.align 2
-Cry_Skitty::
-	.incbin "sound/direct_sound_samples/cries/skitty.bin"
 
-	.align 2
-Cry_Delcatty::
-	.incbin "sound/direct_sound_samples/cries/delcatty.bin"
 
 	.align 2
 Cry_Gulpin::
@@ -1535,13 +1478,7 @@ Cry_Barboach::
 Cry_Whiscash::
 	.incbin "sound/direct_sound_samples/cries/whiscash.bin"
 
-	.align 2
-Cry_Corphish::
-	.incbin "sound/direct_sound_samples/cries/corphish.bin"
 
-	.align 2
-Cry_Crawdaunt::
-	.incbin "sound/direct_sound_samples/cries/crawdaunt.bin"
 
 	.align 2
 Cry_Spoink::
@@ -1551,25 +1488,10 @@ Cry_Spoink::
 Cry_Grumpig::
 	.incbin "sound/direct_sound_samples/cries/grumpig.bin"
 
-	.align 2
-Cry_Trapinch::
-	.incbin "sound/direct_sound_samples/cries/trapinch.bin"
 
-	.align 2
-Cry_Vibrava::
-	.incbin "sound/direct_sound_samples/cries/vibrava.bin"
 
-	.align 2
-Cry_Flygon::
-	.incbin "sound/direct_sound_samples/cries/flygon.bin"
 
-	.align 2
-Cry_Cacnea::
-	.incbin "sound/direct_sound_samples/cries/cacnea.bin"
 
-	.align 2
-Cry_Cacturne::
-	.incbin "sound/direct_sound_samples/cries/cacturne.bin"
 
 	.align 2
 Cry_Baltoy::
@@ -1607,17 +1529,8 @@ Cry_Meditite::
 Cry_Medicham::
 	.incbin "sound/direct_sound_samples/cries/medicham.bin"
 
-	.align 2
-Cry_Spheal::
-	.incbin "sound/direct_sound_samples/cries/spheal.bin"
 
-	.align 2
-Cry_Sealeo::
-	.incbin "sound/direct_sound_samples/cries/sealeo.bin"
 
-	.align 2
-Cry_Walrein::
-	.incbin "sound/direct_sound_samples/cries/walrein.bin"
 
 	.align 2
 Cry_Clamperl::
@@ -1647,41 +1560,14 @@ Cry_Anorith::
 Cry_Armaldo::
 	.incbin "sound/direct_sound_samples/cries/armaldo.bin"
 
-	.align 2
-Cry_Beldum::
-	.incbin "sound/direct_sound_samples/cries/beldum.bin"
 
-	.align 2
-Cry_Metang::
-	.incbin "sound/direct_sound_samples/cries/metang.bin"
 
-	.align 2
-Cry_Metagross::
-	.incbin "sound/direct_sound_samples/cries/metagross.bin"
 
-	.align 2
-Cry_Bagon::
-	.incbin "sound/direct_sound_samples/cries/bagon.bin"
 
-	.align 2
-Cry_Shelgon::
-	.incbin "sound/direct_sound_samples/cries/shelgon.bin"
 
-	.align 2
-Cry_Regirock::
-	.incbin "sound/direct_sound_samples/cries/regirock.bin"
 
-	.align 2
-Cry_Regice::
-	.incbin "sound/direct_sound_samples/cries/regice.bin"
 
-	.align 2
-Cry_Registeel::
-	.incbin "sound/direct_sound_samples/cries/registeel.bin"
 
-	.align 2
-Cry_Castform::
-	.incbin "sound/direct_sound_samples/cries/castform.bin"
 
 	.align 2
 Cry_Volbeat::
@@ -1719,9 +1605,6 @@ Cry_Relicanth::
 Cry_Luvdisc::
 	.incbin "sound/direct_sound_samples/cries/luvdisc.bin"
 
-	.align 2
-Cry_Salamence::
-	.incbin "sound/direct_sound_samples/cries/salamence.bin"
 
 	.align 2
 Cry_Breloom::
@@ -1735,13 +1618,7 @@ Cry_Shroomish::
 Cry_Linoone::
 	.incbin "sound/direct_sound_samples/cries/linoone.bin"
 
-	.align 2
-Cry_Tropius::
-	.incbin "sound/direct_sound_samples/cries/tropius.bin"
 
-	.align 2
-Cry_Wailmer::
-	.incbin "sound/direct_sound_samples/cries/wailmer.bin"
 
 	.align 2
 Cry_Zigzagoon::
@@ -1755,17 +1632,11 @@ Cry_Exploud::
 Cry_Loudred::
 	.incbin "sound/direct_sound_samples/cries/loudred.bin"
 
-	.align 2
-Cry_Wailord::
-	.incbin "sound/direct_sound_samples/cries/wailord.bin"
 
 	.align 2
 Cry_Whismur::
 	.incbin "sound/direct_sound_samples/cries/whismur.bin"
 
-	.align 2
-Cry_Snorunt::
-	.incbin "sound/direct_sound_samples/cries/snorunt.bin"
 
 	.align 2
 Cry_Chimecho::
@@ -2116,25 +1987,10 @@ Cry_Custom_FEEBAS_KANTONIAN::
 Cry_Custom_PORYGON3::
 	.incbin "sound/direct_sound_samples/cries/custom_porygon3.bin"
 
-	.align 2
-Cry_Custom_PICHU_ALOLAN::
-	.incbin "sound/direct_sound_samples/cries/custom_pichu_alolan.bin"
 
-	.align 2
-Cry_Custom_PIKACHU_ALOLAN::
-	.incbin "sound/direct_sound_samples/cries/custom_pikachu_alolan.bin"
 
-	.align 2
-Cry_Custom_EXEGGCUTE_ALOLAN::
-	.incbin "sound/direct_sound_samples/cries/custom_exeggcute_alolan.bin"
 
-	.align 2
-Cry_Custom_CUBONE_ALOLAN::
-	.incbin "sound/direct_sound_samples/cries/custom_cubone_alolan.bin"
 
-	.align 2
-Cry_Custom_KOFFING_GALARIAN::
-	.incbin "sound/direct_sound_samples/cries/custom_koffing_galarian.bin"
 
 	.align 2
 Cry_Imported_PONYTA_GALARIAN::

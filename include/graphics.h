@@ -4566,16 +4566,6 @@ extern const u32 gMonPalette_AlolanMarowak[];
 extern const u32 gMonShinyPalette_AlolanMarowak[];
 extern const u8 gMonIcon_AlolanMarowak[];
 
-extern const u32 gMonFrontPic_RegionalPosePichu[];
-extern const u32 gMonBackPic_RegionalPosePichu[];
-extern const u32 gMonFrontPic_RegionalPosePikachu[];
-extern const u32 gMonBackPic_RegionalPosePikachu[];
-extern const u32 gMonFrontPic_RegionalPoseExeggcute[];
-extern const u32 gMonBackPic_RegionalPoseExeggcute[];
-extern const u32 gMonFrontPic_RegionalPoseCubone[];
-extern const u32 gMonBackPic_RegionalPoseCubone[];
-extern const u32 gMonFrontPic_RegionalPoseKoffing[];
-extern const u32 gMonBackPic_RegionalPoseKoffing[];
 
 
 extern const u32 gMonFrontPic_GalarianFarfetchd[];

@@ -1,0 +1,282 @@
+{
+  "name": "Pokémon Expeditions Kanto",
+  "draftSpecies": [],
+  "excludedSpecies": {
+    "TORCHIC": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "AGGRON": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "ARON": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "BAGON": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "BANETTE": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "BELDUM": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "BLAZIKEN": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "CACNEA": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "CACTURNE": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "CARVANHA": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "CASTFORM": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "COMBUSKEN": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "CORPHISH": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "CRAWDAUNT": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "DELCATTY": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "DEOXYS": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "ELECTRIKE": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "FLYGON": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "FROSLASS": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "GLALIE": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "GROUDON": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "GROVYLE": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "JIRACHI": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "KECLEON": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "KYOGRE": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "LAIRON": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "LATIAS": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "LATIOS": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "LOMBRE": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "LOTAD": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "LUDICOLO": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "MANECTRIC": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "MARSHTOMP": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "MASQUERAIN": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "METAGROSS": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "METANG": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "MUDKIP": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "NOSEPASS": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "RAYQUAZA": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "REGICE": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "REGIROCK": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "REGISTEEL": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SALAMENCE": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SCEPTILE": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SEALEO": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SEVIPER": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SHARPEDO": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SHELGON": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SHUPPET": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SKITTY": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SNORUNT": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SPHEAL": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SPIRITOMB": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SURSKIT": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "SWAMPERT": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "TORKOAL": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "TRAPINCH": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "TREECKO": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "TROPIUS": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "VIBRAVA": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "WAILMER": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "WAILORD": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "WALREIN": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "ZANGOOSE": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "CUBONE_ALOLAN": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "EXEGGCUTE_ALOLAN": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "KOFFING_GALARIAN": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "PICHU_ALOLAN": {
+      "habitats": [],
+      "obtainable": false
+    },
+    "PIKACHU_ALOLAN": {
+      "habitats": [],
+      "obtainable": false
+    }
+  }
+}

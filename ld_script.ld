@@ -816,7 +816,6 @@ SECTIONS {
         sound/songs/midi/se_help_open.o(.rodata);
         sound/songs/midi/se_help_close.o(.rodata);
         sound/songs/midi/se_help_error.o(.rodata);
-        sound/songs/midi/se_deoxys_move.o(.rodata);
         sound/songs/midi/mus_heal.o(.rodata);
         sound/songs/midi/mus_level_up.o(.rodata);
         sound/songs/midi/mus_obtain_item.o(.rodata);
@@ -898,11 +897,9 @@ SECTIONS {
         sound/songs/midi/mus_sevii_45.o(.rodata);
         sound/songs/midi/mus_sevii_67.o(.rodata);
         sound/songs/midi/mus_poke_flute.o(.rodata);
-        sound/songs/midi/mus_vs_deoxys.o(.rodata);
         sound/songs/midi/mus_vs_mewtwo.o(.rodata);
         sound/songs/midi/mus_vs_legend.o(.rodata);
         sound/songs/midi/mus_encounter_gym_leader.o(.rodata);
-        sound/songs/midi/mus_encounter_deoxys.o(.rodata);
         sound/songs/midi/mus_slow_pallet.o(.rodata);
         sound/songs/midi/mus_rocket_league.o(.rodata);
         sound/songs/midi/mus_help_menu_menu.o(.rodata);

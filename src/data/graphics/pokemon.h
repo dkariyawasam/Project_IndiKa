@@ -2778,16 +2778,6 @@ const u32 gMonPalette_AlolanMarowak[] = INCBIN_U32("graphics/pokemon/marowak_alo
 const u32 gMonShinyPalette_AlolanMarowak[] = INCBIN_U32("graphics/pokemon/marowak_alolan/shiny.gbapal.lz");
 const u8 gMonIcon_AlolanMarowak[] = INCBIN_U8("graphics/pokemon/marowak_alolan/icon.4bpp");
 
-const u32 gMonFrontPic_RegionalPosePichu[] = INCBIN_U32("graphics/pokemon/pichu_alolan/front.4bpp.lz");
-const u32 gMonBackPic_RegionalPosePichu[] = INCBIN_U32("graphics/pokemon/pichu_alolan/back.4bpp.lz");
-const u32 gMonFrontPic_RegionalPosePikachu[] = INCBIN_U32("graphics/pokemon/pikachu_alolan/front.4bpp.lz");
-const u32 gMonBackPic_RegionalPosePikachu[] = INCBIN_U32("graphics/pokemon/pikachu_alolan/back.4bpp.lz");
-const u32 gMonFrontPic_RegionalPoseExeggcute[] = INCBIN_U32("graphics/pokemon/exeggcute_alolan/front.4bpp.lz");
-const u32 gMonBackPic_RegionalPoseExeggcute[] = INCBIN_U32("graphics/pokemon/exeggcute_alolan/back.4bpp.lz");
-const u32 gMonFrontPic_RegionalPoseCubone[] = INCBIN_U32("graphics/pokemon/cubone_alolan/front.4bpp.lz");
-const u32 gMonBackPic_RegionalPoseCubone[] = INCBIN_U32("graphics/pokemon/cubone_alolan/back.4bpp.lz");
-const u32 gMonFrontPic_RegionalPoseKoffing[] = INCBIN_U32("graphics/pokemon/koffing_galarian/front.4bpp.lz");
-const u32 gMonBackPic_RegionalPoseKoffing[] = INCBIN_U32("graphics/pokemon/koffing_galarian/back.4bpp.lz");
 
 
 const u32 gMonFrontPic_GalarianFarfetchd[] = INCBIN_U32("graphics/pokemon/farfetchd_galarian/front.4bpp.lz");
