@@ -66,6 +66,7 @@ static const struct TrainerNickname sMistyNicknames[] = {
 };
 
 static const struct TrainerNickname sLtSurgeNicknames[] = {
+    {SPECIES_CHINCHOU, _("SONAR")},
     {SPECIES_LANTURN, _("SONAR")},
     {SPECIES_TYNAMO, _("TORPEDO")},
     {SPECIES_EELEKTRIK, _("TORPEDO")},

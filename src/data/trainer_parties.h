@@ -4311,8 +4311,8 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderLtSurge1[] = {
     {
         .iv = 0,
         .lvl = 13,
-        .species = SPECIES_PICHU,
-        .moves = {MOVE_THUNDER_WAVE, MOVE_SWEET_KISS, MOVE_THUNDER_SHOCK, MOVE_CHARM},
+        .species = SPECIES_PLUSLE,
+        .moves = {MOVE_THUNDER_WAVE, MOVE_THUNDER_SHOCK, MOVE_QUICK_ATTACK, MOVE_HELPING_HAND},
     },
     {
         .iv = 0,
@@ -4332,14 +4332,14 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderLtSurge2[] = {
     {
         .iv = 0,
         .lvl = 20,
-        .species = SPECIES_PIKACHU,
-        .moves = {MOVE_THUNDER_WAVE, MOVE_THUNDER_SHOCK, MOVE_QUICK_ATTACK, MOVE_BODY_SLAM},
+        .species = SPECIES_PLUSLE,
+        .moves = {MOVE_THUNDER_WAVE, MOVE_THUNDER_SHOCK, MOVE_QUICK_ATTACK, MOVE_HELPING_HAND},
     },
     {
         .iv = 0,
         .lvl = 23,
-        .species = SPECIES_VOLTORB,
-        .moves = {MOVE_SPARK, MOVE_THUNDER_WAVE, MOVE_EXPLOSION, MOVE_SCREECH},
+        .species = SPECIES_CHINCHOU,
+        .moves = {MOVE_WATER_GUN, MOVE_THUNDER_WAVE, MOVE_SUPERSONIC, MOVE_FLAIL},
     },
 };
 
@@ -4347,8 +4347,8 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderLtSurge3[] = {
     {
         .iv = 0,
         .lvl = 23,
-        .species = SPECIES_PIKACHU,
-        .moves = {MOVE_THUNDER_WAVE, MOVE_THUNDER_SHOCK, MOVE_QUICK_ATTACK, MOVE_BODY_SLAM},
+        .species = SPECIES_PLUSLE,
+        .moves = {MOVE_THUNDER_WAVE, MOVE_THUNDER_SHOCK, MOVE_QUICK_ATTACK, MOVE_HELPING_HAND},
     },
     {
         .iv = 0,
@@ -4359,8 +4359,8 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderLtSurge3[] = {
     {
         .iv = 0,
         .lvl = 27,
-        .species = SPECIES_MAGNEMITE,
-        .moves = {MOVE_THUNDER_WAVE, MOVE_SPARK, MOVE_DOUBLE_EDGE, MOVE_SUBSTITUTE},
+        .species = SPECIES_LANTURN,
+        .moves = {MOVE_SPARK, MOVE_WATER_GUN, MOVE_THUNDER_WAVE, MOVE_SUPERSONIC},
     },
 };
 
@@ -4368,20 +4368,20 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderLtSurge4[] = {
     {
         .iv = 0,
         .lvl = 29,
-        .species = SPECIES_PIKACHU,
-        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SLAM, MOVE_QUICK_ATTACK},
+        .species = SPECIES_PLUSLE,
+        .moves = {MOVE_SPARK, MOVE_ENCORE, MOVE_THUNDER_WAVE, MOVE_CHARGE},
     },
     {
         .iv = 0,
         .lvl = 30,
-        .species = SPECIES_ELECTABUZZ,
-        .moves = {MOVE_THUNDER_PUNCH, MOVE_LIGHT_SCREEN, MOVE_SWIFT, MOVE_THUNDER_WAVE},
+        .species = SPECIES_LANTURN,
+        .moves = {MOVE_SPARK, MOVE_WATER_GUN, MOVE_THUNDER_WAVE, MOVE_SUPERSONIC},
     },
     {
         .iv = 0,
         .lvl = 31,
-        .species = SPECIES_EELEKTRIK,
-        .moves = {MOVE_SPARK, MOVE_ACID, MOVE_THUNDER_WAVE, MOVE_BIND},
+        .species = SPECIES_TYNAMO,
+        .moves = {MOVE_TACKLE, MOVE_THUNDER_WAVE, MOVE_CHARGE, MOVE_SPARK},
     },
     {
         .iv = 0,
@@ -4395,8 +4395,8 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderLtSurge5[] = {
     {
         .iv = 0,
         .lvl = 31,
-        .species = SPECIES_PIKACHU,
-        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SLAM, MOVE_QUICK_ATTACK},
+        .species = SPECIES_PLUSLE,
+        .moves = {MOVE_SPARK, MOVE_ENCORE, MOVE_THUNDER_WAVE, MOVE_CHARGE},
     },
     {
         .iv = 0,
@@ -4407,20 +4407,20 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderLtSurge5[] = {
     {
         .iv = 0,
         .lvl = 34,
-        .species = SPECIES_PLUSLE,
-        .moves = {MOVE_SPARK, MOVE_ENCORE, MOVE_THUNDER_WAVE, MOVE_CHARGE},
-    },
-    {
-        .iv = 0,
-        .lvl = 36,
         .species = SPECIES_MINUN,
         .moves = {MOVE_SPARK, MOVE_ENCORE, MOVE_THUNDER_WAVE, MOVE_CHARM},
     },
     {
         .iv = 0,
+        .lvl = 36,
+        .species = SPECIES_LANTURN,
+        .moves = {MOVE_SPARK, MOVE_WATER_GUN, MOVE_CONFUSE_RAY, MOVE_THUNDER_WAVE},
+    },
+    {
+        .iv = 0,
         .lvl = 38,
-        .species = SPECIES_EELEKTRIK,
-        .moves = {MOVE_THUNDERBOLT, MOVE_ACID, MOVE_THUNDER_WAVE, MOVE_PROTECT},
+        .species = SPECIES_TYNAMO,
+        .moves = {MOVE_TACKLE, MOVE_THUNDER_WAVE, MOVE_CHARGE, MOVE_SPARK},
     },
 };
 
@@ -4428,14 +4428,14 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderLtSurge6[] = {
     {
         .iv = 0,
         .lvl = 38,
-        .species = SPECIES_RAICHU,
-        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_QUICK_ATTACK, MOVE_BODY_SLAM},
+        .species = SPECIES_PLUSLE,
+        .moves = {MOVE_SPARK, MOVE_ENCORE, MOVE_THUNDER_WAVE, MOVE_CHARGE},
     },
     {
         .iv = 0,
         .lvl = 39,
-        .species = SPECIES_ELECTRODE,
-        .moves = {MOVE_THUNDERBOLT, MOVE_LIGHT_SCREEN, MOVE_EXPLOSION, MOVE_THUNDER_WAVE},
+        .species = SPECIES_LANTURN,
+        .moves = {MOVE_THUNDERBOLT, MOVE_SURF, MOVE_CONFUSE_RAY, MOVE_THUNDER_WAVE},
     },
     {
         .iv = 0,
@@ -4461,8 +4461,8 @@ static const struct TrainerMonNoItemCustomMoves sParty_LeaderLtSurge7[] = {
     {
         .iv = 0,
         .lvl = 41,
-        .species = SPECIES_RAICHU,
-        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_QUICK_ATTACK, MOVE_BODY_SLAM},
+        .species = SPECIES_PLUSLE,
+        .moves = {MOVE_SPARK, MOVE_ENCORE, MOVE_THUNDER_WAVE, MOVE_CHARGE},
     },
     {
         .iv = 0,

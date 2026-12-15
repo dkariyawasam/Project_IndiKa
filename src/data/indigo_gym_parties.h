@@ -2,8 +2,8 @@
 static const struct TrainerMonItemCustomMoves sParty_IndigoBROCK_7[] = {
     { .iv = 250, .lvl = 50, .species = SPECIES_AERODACTYL, .heldItem = ITEM_LUM_BERRY,
       .moves = {MOVE_ROCK_SLIDE, MOVE_AERIAL_ACE, MOVE_TAUNT, MOVE_PROTECT} },
-    { .iv = 250, .lvl = 50, .species = SPECIES_GOLEM, .heldItem = ITEM_SOFT_SAND,
-      .moves = {MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_BRICK_BREAK, MOVE_PROTECT} },
+    { .iv = 250, .lvl = 50, .species = SPECIES_RELICANTH, .heldItem = ITEM_HARD_STONE,
+      .moves = {MOVE_WATERFALL, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_PROTECT} },
     { .iv = 250, .lvl = 50, .species = SPECIES_OMASTAR, .heldItem = ITEM_MYSTIC_WATER,
       .moves = {MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_POWER_GEM, MOVE_PROTECT} },
     { .iv = 250, .lvl = 50, .species = SPECIES_KABUTOPS, .heldItem = ITEM_HARD_STONE,
@@ -15,8 +15,8 @@ static const struct TrainerMonItemCustomMoves sParty_IndigoBROCK_7[] = {
 };
 
 static const struct TrainerMonItemCustomMoves sParty_IndigoMISTY_7[] = {
-    { .iv = 250, .lvl = 50, .species = SPECIES_POLITOED, .heldItem = ITEM_LEFTOVERS,
-      .moves = {MOVE_RAIN_DANCE, MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_PROTECT} },
+    { .iv = 250, .lvl = 50, .species = SPECIES_GYARADOS, .heldItem = ITEM_LEFTOVERS,
+      .moves = {MOVE_WATERFALL, MOVE_EARTHQUAKE, MOVE_DRAGON_DANCE, MOVE_PROTECT} },
     { .iv = 250, .lvl = 50, .species = SPECIES_KINGDRA, .heldItem = ITEM_MYSTIC_WATER,
       .moves = {MOVE_HYDRO_PUMP, MOVE_DRAGON_PULSE, MOVE_ICE_BEAM, MOVE_PROTECT} },
     { .iv = 250, .lvl = 50, .species = SPECIES_LANTURN, .heldItem = ITEM_SITRUS_BERRY,

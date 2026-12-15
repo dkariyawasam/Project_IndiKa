@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate the active Dex roster and sort orders without renumbering saved Dex IDs."""
-import argparse, re
+import argparse, re, json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 def read(p): return (ROOT/p).read_text()
@@ -13,10 +13,13 @@ def derive():
     entries = dict(re.findall(r'\[NATIONAL_DEX_(\w+)\]\s*=\s*\{(.*?)\n    \}',read('src/data/pokemon/pokedex_entries.h'),re.S))
     names = dict(re.findall(r'\[SPECIES_(\w+)\]\s*=\s*_\("([^"]+)"\)',read('src/data/text/species_names.h')))
     learns = dict(re.findall(r'\[SPECIES_(\w+)\]\s*=\s*(\w+)',read('src/data/pokemon/level_up_learnset_pointers.h')))
+    manifest=ROOT/'studio-project.json'
+    explicit=json.loads(manifest.read_text()).get('excludedSpecies',{}) if manifest.exists() else {}
     active=[]; excluded={}
     for n in dex:
         if n in ('NONE','COUNT') or n.startswith('OLD_UNOWN_'): continue
         reasons=[]
+        if n in explicit: reasons.append('excluded from this project')
         if n in ('PICHU_ALOLAN', 'PIKACHU_ALOLAN', 'EXEGGCUTE_ALOLAN', 'CUBONE_ALOLAN', 'KOFFING_GALARIAN'): reasons.append('retired: Safari origin determines regional evolution')
         if n == 'PORYGON3': reasons.append('reserved for future Patch Disc release')
         if n not in mapped: reasons.append('not mapped/retired')
