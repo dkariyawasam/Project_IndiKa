@@ -1053,7 +1053,7 @@ static void DexScreen_DrawHabitatGrid(void)
         AddTextPrinterParameterized3(windowId, FONT_SMALL, x + 8, y, unlocked ? normal : locked, TEXT_SKIP_DRAW, sHabitatGridItems[i].label);
         if (i == sPokedexScreenData->modeSelectCursorPos)
             AddTextPrinterParameterized3(windowId, FONT_SMALL, x, y, normal, TEXT_SKIP_DRAW, cursor);
-        if (id < DEX_CATEGORY_COUNT && (DexScreen_HabitatReady(id) || (gSaveBlock1Ptr->dexHabitatRewards & (1 << id))))
+        if (id < DEX_CATEGORY_NON_NATIVE && (DexScreen_HabitatReady(id) || (gSaveBlock1Ptr->dexHabitatRewards & (1 << id))))
             DexScreen_DrawHabitatBall(windowId, x + 96, y - 1);
     }
     PutWindowTilemap(windowId);
@@ -2832,7 +2832,8 @@ static bool8 DexScreen_HabitatReady(u8 category)
 {
     u8 page, mon;
     DexScreen_InitHabitatRewards();
-    if (category >= DEX_CATEGORY_COUNT || (gSaveBlock1Ptr->dexHabitatRewards & (1 << category)))
+    // Non-native is a browsing category, not a completable habitat.
+    if (category >= DEX_CATEGORY_NON_NATIVE || (gSaveBlock1Ptr->dexHabitatRewards & (1 << category)))
         return FALSE;
     for (page = 0; page < gDexCategories[category].count; page++)
         for (mon = 0; mon < gDexCategories[category].page[page].count; mon++)

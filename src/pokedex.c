@@ -155,7 +155,8 @@ bool16 HasAllMons(void)
     return HasAllKantoMons();
 }
 
-// Diploma and card completion require obtainable Pokémon, including Safari forms.
+// Diploma and card completion require native-habitat Pokémon, including Safari forms.
+// Non-native Pokémon (including all starter families) do not block completion.
 bool16 HasAllObtainableMons(void)
 {
     u16 i;
