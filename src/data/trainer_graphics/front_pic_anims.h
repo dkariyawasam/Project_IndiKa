@@ -578,6 +578,7 @@ const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
     [TRAINER_PIC_LADY]                  = sAnims_Lady,
     [TRAINER_PIC_ROCKET_ADMIN_PROTON] = sAnims_RocketGruntM,
     [TRAINER_PIC_ROCKET_ACE_KARDINAL] = sAnims_RocketGruntM,
+    [TRAINER_PIC_ROCKET_ACE_SHION] = sAnims_RocketGruntF,
     [TRAINER_PIC_BILL] = sAnims_Pokemaniac,
     [TRAINER_PIC_ROCKET_ADMIN_PETREL] = sAnims_RocketGruntM,
     [TRAINER_PIC_ROCKET_ADMIN_ARCHER] = sAnims_RocketGruntM,
