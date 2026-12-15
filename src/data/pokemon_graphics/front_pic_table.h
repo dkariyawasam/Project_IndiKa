@@ -537,5 +537,5 @@ const struct CompressedSpriteSheet gMonFrontPicTable[] =
     SPECIES_SPRITE(WOOPER_PALDEAN, gMonFrontPic_WooperPaldean),
 
     SPECIES_SPRITE(CLODSIRE, gMonFrontPic_Clodsire),
-
+    SPECIES_SPRITE(SUDOWOODO, gMonFrontPic_Sudowoodo),
 };

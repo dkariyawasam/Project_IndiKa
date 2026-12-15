@@ -466,7 +466,7 @@ static const u16 sSpeciesToHoennPokedexNum[NUM_SPECIES - 1] =
     SPECIES_TO_HOENN(SIRFETCHD),
     SPECIES_TO_HOENN(WOOPER_PALDEAN),
     SPECIES_TO_HOENN(CLODSIRE),
-
+    SPECIES_TO_HOENN(SUDOWOODO),
 };
 
  // Assigns all species to the National Dex Index (Summary No. for National Dex)
@@ -908,7 +908,7 @@ static const u16 sSpeciesToNationalPokedexNum[NUM_SPECIES - 1] =
     SPECIES_TO_NATIONAL(SIRFETCHD),
     SPECIES_TO_NATIONAL(WOOPER_PALDEAN),
     SPECIES_TO_NATIONAL(CLODSIRE),
-
+    SPECIES_TO_NATIONAL(SUDOWOODO),
 };
 
 // Assigns all Hoenn Dex Indexes to a National Dex Index
@@ -1275,7 +1275,7 @@ static const u16 sHoennToNationalOrder[NUM_SPECIES - 1] =
     HOENN_TO_NATIONAL(SIRFETCHD),
     HOENN_TO_NATIONAL(WOOPER_PALDEAN),
     HOENN_TO_NATIONAL(CLODSIRE),
-
+    HOENN_TO_NATIONAL(SUDOWOODO),
 };
 
 static const struct SpindaSpot sSpindaSpotGraphics[] =
@@ -5216,71 +5216,6 @@ u16 GetEvolutionTargetSpecies(struct Pokemon *mon, u8 type, u16 evolutionItem)
     return targetSpecies;
 }
 
-// Retain the old IDs as save-compatible aliases, but retire them from encounters/Dex.
-static bool8 NormalizeSafariPreEvolution(struct BoxPokemon *mon)
-{
-    u16 species = GetBoxMonData(mon, MON_DATA_SPECIES, NULL);
-    u16 replacement;
-    u8 origin = MAPSEC_KANTO_SAFARI_ZONE;
-    u8 legacyMetLevel = 1;
-    u8 nickname[POKEMON_NAME_LENGTH + 1];
-    if (species == SPECIES_PICHU_ALOLAN)
-        replacement = SPECIES_PICHU;
-    else if (species == SPECIES_PIKACHU_ALOLAN)
-        replacement = SPECIES_PIKACHU;
-    else if (species == SPECIES_EXEGGCUTE_ALOLAN)
-        replacement = SPECIES_EXEGGCUTE;
-    else if (species == SPECIES_CUBONE_ALOLAN)
-        replacement = SPECIES_CUBONE;
-    else if (species == SPECIES_KOFFING_GALARIAN)
-        replacement = SPECIES_KOFFING;
-    else
-        return FALSE;
-    GetBoxMonData(mon, MON_DATA_NICKNAME, nickname);
-    if (!StringCompare(nickname, gSpeciesNames[species]))
-        SetBoxMonData(mon, MON_DATA_NICKNAME, gSpeciesNames[replacement]);
-    SetBoxMonData(mon, MON_DATA_SPECIES, &replacement);
-    SetBoxMonData(mon, MON_DATA_MET_LOCATION, &origin);
-    // Old custom forms were always eligible, including any previously hatched copies.
-    if (!GetBoxMonData(mon, MON_DATA_MET_LEVEL, NULL))
-        SetBoxMonData(mon, MON_DATA_MET_LEVEL, &legacyMetLevel);
-    return TRUE;
-}
-
-void MigrateSafariPreEvolutions(void)
-{
-    u16 i, box;
-    u16 oldDex, newDex;
-    static const u16 oldSpecies[] = {SPECIES_PICHU_ALOLAN, SPECIES_PIKACHU_ALOLAN, SPECIES_EXEGGCUTE_ALOLAN, SPECIES_CUBONE_ALOLAN, SPECIES_KOFFING_GALARIAN};
-    static const u16 newSpecies[] = {SPECIES_PICHU, SPECIES_PIKACHU, SPECIES_EXEGGCUTE, SPECIES_CUBONE, SPECIES_KOFFING};
-    // Keep the old Non-native page's claimed reward when its first species changes.
-    if (gSaveBlock1Ptr->dexPageRewards[SPECIES_PICHU_ALOLAN / 8] & (1 << (SPECIES_PICHU_ALOLAN % 8)))
-        gSaveBlock1Ptr->dexPageRewards[SPECIES_RAICHU_ALOLAN / 8] |= 1 << (SPECIES_RAICHU_ALOLAN % 8);
-    if (gSaveBlock1Ptr->dexPageRewards[SPECIES_EXEGGCUTE_ALOLAN / 8] & (1 << (SPECIES_EXEGGCUTE_ALOLAN % 8)))
-        gSaveBlock1Ptr->dexPageRewards[SPECIES_EXEGGUTOR_ALOLAN / 8] |= 1 << (SPECIES_EXEGGUTOR_ALOLAN % 8);
-    if (gSaveBlock1Ptr->dexPageRewards[SPECIES_CUBONE_ALOLAN / 8] & (1 << (SPECIES_CUBONE_ALOLAN % 8)))
-        gSaveBlock1Ptr->dexPageRewards[SPECIES_MAROWAK_ALOLAN / 8] |= 1 << (SPECIES_MAROWAK_ALOLAN % 8);
-    if (gSaveBlock1Ptr->dexPageRewards[SPECIES_KOFFING_GALARIAN / 8] & (1 << (SPECIES_KOFFING_GALARIAN % 8)))
-        gSaveBlock1Ptr->dexPageRewards[SPECIES_WEEZING_GALARIAN / 8] |= 1 << (SPECIES_WEEZING_GALARIAN % 8);
-    for (i = 0; i < PARTY_SIZE; i++)
-        if (NormalizeSafariPreEvolution(&gPlayerParty[i].box))
-            CalculateMonStats(&gPlayerParty[i]);
-    for (box = 0; box < TOTAL_BOXES_COUNT; box++)
-        for (i = 0; i < IN_BOX_COUNT; i++)
-            NormalizeSafariPreEvolution(GetBoxedMonPtr(box, i));
-    for (i = 0; i < DAYCARE_MON_COUNT; i++)
-        NormalizeSafariPreEvolution(&gSaveBlock1Ptr->daycare.mons[i].mon);
-    for (i = 0; i < ARRAY_COUNT(oldSpecies); i++)
-    {
-        oldDex = SpeciesToNationalPokedexNum(oldSpecies[i]);
-        newDex = SpeciesToNationalPokedexNum(newSpecies[i]);
-        if (GetSetPokedexFlag(oldDex, FLAG_GET_SEEN))
-            GetSetPokedexFlag(newDex, FLAG_SET_SEEN);
-        if (GetSetPokedexFlag(oldDex, FLAG_GET_CAUGHT))
-            GetSetPokedexFlag(newDex, FLAG_SET_CAUGHT);
-    }
-}
-
 static u16 HoennPokedexNumToSpecies(u16 hoennNum)
 {
     u16 species;
@@ -5361,6 +5296,9 @@ u16 HoennToNationalOrder(u16 hoennNum)
 
 u16 SpeciesToCryId(u16 species)
 {
+    if (species == SPECIES_SUDOWOODO - 1)
+        return 474;
+
     // This function receives species - 1; the deep form occupies a Kanto/Johto slot.
     if (species == SPECIES_MAGIKARP_KANTONIAN - 1)
         return 456;

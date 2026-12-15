@@ -412,7 +412,8 @@ static const u8 sMonPosAttributes[][PSA_MON_ATTR_COUNT] = {
     [SPECIES_OMATO           - 1] = {29, 17, 48, 27, 30},
     [SPECIES_OMATOPS         - 1] = {28, 17, 48, 27, 30},
     [SPECIES_OLD_UNOWN_EMARK - 1] = {32, 33,  8, 32, 43},
-    [SPECIES_OLD_UNOWN_QMARK - 1] = {32, 35,  8, 32, 45}
+    [SPECIES_OLD_UNOWN_QMARK - 1] = {32, 35,  8, 32, 45},
+    [SPECIES_SUDOWOODO       - 1] = {32, 16, 48, 32, 31},
 };
 
 void AddTextPrinterParameterized3(u8 windowId, u8 fontId, u8 x, u8 y, const u8 * color, s8 speed, const u8 * str)

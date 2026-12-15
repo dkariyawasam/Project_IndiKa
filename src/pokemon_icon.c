@@ -490,8 +490,8 @@ const u8 *const gMonIconTable[] = {
     [SPECIES_EELEKTROSS   ] = gMonIcon_Eelektross,
     [SPECIES_RATTATA_ALOLAN] = gMonIcon_AlolanRattata,
     [SPECIES_RATICATE_ALOLAN] = gMonIcon_AlolanRaticate,
-    [SPECIES_PICHU_ALOLAN ] = gMonIcon_Pichu,
-    [SPECIES_PIKACHU_ALOLAN] = gMonIcon_Pikachu,
+    [SPECIES_PICHU_ALOLAN] = gMonIcon_QuestionMark,
+    [SPECIES_PIKACHU_ALOLAN] = gMonIcon_QuestionMark,
     [SPECIES_RAICHU_ALOLAN] = gMonIcon_AlolanRaichu,
     [SPECIES_SANDSHREW_ALOLAN] = gMonIcon_AlolanSandshrew,
     [SPECIES_SANDSLASH_ALOLAN] = gMonIcon_AlolanSandslash,
@@ -508,13 +508,13 @@ const u8 *const gMonIconTable[] = {
     [SPECIES_MUK_ALOLAN   ] = gMonIcon_AlolanMuk,
     [SPECIES_VULPIX_ALOLAN] = gMonIcon_AlolanVulpix,
     [SPECIES_NINETALES_ALOLAN] = gMonIcon_AlolanNinetales,
-    [SPECIES_EXEGGCUTE_ALOLAN] = gMonIcon_Exeggcute,
+    [SPECIES_EXEGGCUTE_ALOLAN] = gMonIcon_QuestionMark,
     [SPECIES_EXEGGUTOR_ALOLAN] = gMonIcon_AlolanExeggutor,
-    [SPECIES_CUBONE_ALOLAN] = gMonIcon_Cubone,
+    [SPECIES_CUBONE_ALOLAN] = gMonIcon_QuestionMark,
     [SPECIES_MAROWAK_ALOLAN] = gMonIcon_AlolanMarowak,
     [SPECIES_CORSOLA_GALARIAN] = gMonIcon_GalarianCorsola,
     [SPECIES_CURSOLA      ] = gMonIcon_GalarianCursola,
-    [SPECIES_KOFFING_GALARIAN] = gMonIcon_Koffing,
+    [SPECIES_KOFFING_GALARIAN] = gMonIcon_QuestionMark,
     [SPECIES_WEEZING_GALARIAN] = gMonIcon_GalarianWeezing,
     [SPECIES_EGG]         = gMonIcon_Egg,
     [SPECIES_UNOWN_B]     = gMonIcon_UnownB,
@@ -563,7 +563,7 @@ const u8 *const gMonIconTable[] = {
     [SPECIES_WOOPER_PALDEAN] = gMonIcon_WooperPaldean,
 
     [SPECIES_CLODSIRE] = gMonIcon_Clodsire,
-
+    [SPECIES_SUDOWOODO]   = gMonIcon_Sudowoodo,
 };
 
 const u8 gMonIconPaletteIndices[] = {
@@ -1031,8 +1031,8 @@ const u8 gMonIconPaletteIndices[] = {
     [SPECIES_EELEKTROSS   ] = 0,
     [SPECIES_RATTATA_ALOLAN] = 2,
     [SPECIES_RATICATE_ALOLAN] = 2,
-    [SPECIES_PICHU_ALOLAN ] = 0,
-    [SPECIES_PIKACHU_ALOLAN] = 2,
+    [SPECIES_PICHU_ALOLAN] = 0,
+    [SPECIES_PIKACHU_ALOLAN] = 0,
     [SPECIES_RAICHU_ALOLAN] = 2,
     [SPECIES_SANDSHREW_ALOLAN] = 0,
     [SPECIES_SANDSLASH_ALOLAN] = 0,
@@ -1051,11 +1051,11 @@ const u8 gMonIconPaletteIndices[] = {
     [SPECIES_NINETALES_ALOLAN] = 0,
     [SPECIES_EXEGGCUTE_ALOLAN] = 0,
     [SPECIES_EXEGGUTOR_ALOLAN] = 1,
-    [SPECIES_CUBONE_ALOLAN] = 1,
+    [SPECIES_CUBONE_ALOLAN] = 0,
     [SPECIES_MAROWAK_ALOLAN] = 1,
     [SPECIES_CORSOLA_GALARIAN] = 0,
     [SPECIES_CURSOLA      ] = 0,
-    [SPECIES_KOFFING_GALARIAN] = 2,
+    [SPECIES_KOFFING_GALARIAN] = 0,
     [SPECIES_WEEZING_GALARIAN] = 1,
     [SPECIES_EGG]         = 1,
     [SPECIES_UNOWN_B]     = 0,
@@ -1104,7 +1104,7 @@ const u8 gMonIconPaletteIndices[] = {
     [SPECIES_WOOPER_PALDEAN] = 2,
 
     [SPECIES_CLODSIRE] = 0,
-
+    [SPECIES_SUDOWOODO]   = 1,
 };
 
 const struct SpritePalette gMonIconPaletteTable[] = {

@@ -1161,5 +1161,7 @@ const u16 gEggMoves[] = {
               MOVE_HYPNOSIS,
               MOVE_DREAM_EATER),
 
+    egg_moves(SUDOWOODO,
+              MOVE_SELF_DESTRUCT),
     EGG_MOVES_TERMINATOR
 };

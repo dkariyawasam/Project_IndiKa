@@ -2031,3 +2031,7 @@ Cry_Imported_WOOPER_PALDEAN::
 	.align 2
 Cry_Imported_CLODSIRE::
 	.incbin "sound/direct_sound_samples/cries/imported_clodsire.bin"
+
+	.align 2
+Cry_Sudowoodo::
+	.incbin "sound/direct_sound_samples/cries/sudowoodo.bin"

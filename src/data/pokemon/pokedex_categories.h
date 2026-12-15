@@ -1034,6 +1034,8 @@ static const struct PokedexCategoryPage sDexCategory_UrbanPkmn[] = {
     DEX_CATEGORY(UrbanPkmn_Page18),
 };
 
+static const u16 sDexCategory_NonNativePkmn_Page83[] = { SPECIES_SUDOWOODO };
+
 static const struct PokedexCategoryPage sDexCategory_NonNativePkmn[] = {
     DEX_CATEGORY(NonNativePkmn_Page1),
     DEX_CATEGORY(NonNativePkmn_Page2),
@@ -1086,8 +1088,7 @@ static const struct PokedexCategoryPage sDexCategory_NonNativePkmn[] = {
     DEX_CATEGORY(NonNativePkmn_Page73),
     DEX_CATEGORY(NonNativePkmn_Page74),
     DEX_CATEGORY(NonNativePkmn_Page76),
-
-
+    DEX_CATEGORY(NonNativePkmn_Page83),
 };
 static const struct PokedexCategoryPage sDexCategory_RarePkmn[] = {
     DEX_CATEGORY(RarePkmn_Page1),

@@ -3304,3 +3304,10 @@ const u8 gClodsirePokedexText[] = _(
     "spines rise through its soft, muddy\n"
     "skin.");
 const u8 gClodsirePokedexTextUnused[] = _(" ");
+
+const u8 gSudowoodoPokedexText[] = _(
+    "It disguises itself as a tree to avoid\n"
+    "attack. It hates water, so it will\n"
+    "disappear if it starts raining.");
+
+const u8 gSudowoodoPokedexTextUnused[] = _("");

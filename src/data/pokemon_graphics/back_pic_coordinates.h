@@ -929,6 +929,7 @@ const struct MonCoords gMonBackPicCoords[] =
         .size = MON_COORDS_SIZE(64, 48),
         .y_offset = 8,
     },
+    [SPECIES_SUDOWOODO] =
     {
         .size = MON_COORDS_SIZE(48, 48),
         .y_offset = 8,
@@ -1976,7 +1977,7 @@ const struct MonCoords gMonBackPicCoords[] =
     [SPECIES_COMBEE] =
     {
         .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 0,
+        .y_offset = 18,
     },
     [SPECIES_VESPIQUEN] =
     {
@@ -2006,7 +2007,7 @@ const struct MonCoords gMonBackPicCoords[] =
     [SPECIES_AMBIPOM] =
     {
         .size = MON_COORDS_SIZE(64, 64),
-        .y_offset = 0,
+        .y_offset = 3,
     },
     [SPECIES_ANNIHILAPE] =
     {
@@ -2522,5 +2523,4 @@ const struct MonCoords gMonBackPicCoords[] =
     [SPECIES_WOOPER_PALDEAN] = { .size = MON_COORDS_SIZE(64, 40), .y_offset = 12 },
 
     [SPECIES_CLODSIRE] = { .size = MON_COORDS_SIZE(48, 40), .y_offset = 15 },
-
 };

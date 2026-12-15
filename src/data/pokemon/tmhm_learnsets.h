@@ -8764,4 +8764,31 @@ static const u32 sTMHMLearnsets[][2] =
         | TMHM(TM63_FLASH_CANNON)),
     [SPECIES_WEAVILE] = TMHM_LEARNSET(TMHM(TM60_FOCUS_BLAST)
         | TMHM(TM61_DARK_PULSE)),
+    [SPECIES_SUDOWOODO]   = TMHM_LEARNSET(TMHM(TM01_FOCUS_PUNCH)
+                                        | TMHM(TM04_CALM_MIND)
+                                        | TMHM(TM06_TOXIC)
+                                        | TMHM(TM10_HIDDEN_POWER)
+                                        | TMHM(TM11_SUNNY_DAY)
+                                        | TMHM(TM12_TAUNT)
+                                        | TMHM(TM17_PROTECT)
+                                        | TMHM(TM21_FRUSTRATION)
+                                        | TMHM(TM26_EARTHQUAKE)
+                                        | TMHM(TM27_RETURN)
+                                        | TMHM(TM28_DIG)
+                                        | TMHM(TM31_BRICK_BREAK)
+                                        | TMHM(TM32_DOUBLE_TEAM)
+                                        | TMHM(TM37_SANDSTORM)
+                                        | TMHM(TM39_ROCK_TOMB)
+                                        | TMHM(TM42_FACADE)
+                                        | TMHM(TM43_SECRET_POWER)
+                                        | TMHM(TM44_REST)
+                                        | TMHM(TM45_ATTRACT)
+                                        | TMHM(TM46_THIEF)
+                                        | TMHM(TM54_STRENGTH)
+                                        | TMHM(TM56_ROCK_SMASH)),
+    [SPECIES_PICHU_ALOLAN] = TMHM_LEARNSET(0),
+    [SPECIES_PIKACHU_ALOLAN] = TMHM_LEARNSET(0),
+    [SPECIES_EXEGGCUTE_ALOLAN] = TMHM_LEARNSET(0),
+    [SPECIES_CUBONE_ALOLAN] = TMHM_LEARNSET(0),
+    [SPECIES_KOFFING_GALARIAN] = TMHM_LEARNSET(0),
 };

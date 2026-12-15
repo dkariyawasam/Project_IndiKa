@@ -4668,6 +4668,13 @@ extern const u32 gMonPalette_Clodsire[];
 extern const u32 gMonShinyPalette_Clodsire[];
 extern const u8 gMonIcon_Clodsire[];
 extern const u8 gMonFootprint_Clodsire[];
+extern const u32 gMonFrontPic_Sudowoodo[];
+extern const u32 gMonPalette_Sudowoodo[];
+extern const u32 gMonBackPic_Sudowoodo[];
+extern const u32 gMonShinyPalette_Sudowoodo[];
+extern const u8 gMonIcon_Sudowoodo[];
+extern const u8 gMonFootprint_Sudowoodo[];
+
 #endif //GUARD_GRAPHICS_H
 
 

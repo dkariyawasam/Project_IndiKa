@@ -21,6 +21,8 @@ Use an unmodified English Pokémon FireRed revision 0 file obtained and used in 
 
 ### Updating an existing game
 
+Save compatibility starts with v1.0. Earlier beta saves are not supported by the v1.0 release; start a new game. Before v1.0, Studio may reuse explicitly retired species and Pokédex slots. When publishing v1.0, set `saveCompatibility.baselineEstablished` to `true` and `saveCompatibility.allowPreReleaseSlotReuse` to `false` in `studio-project.json`. After that baseline, assigned species and saved Pokédex IDs must remain stable.
+
 Keep an untouched backup of your battery save (`.sav`). Copy the save beside the newly patched ROM with the same filename stem, or use your emulator’s battery-save import option. Load it through **CONTINUE**. Do not carry an emulator save state between builds. Compatibility is not guaranteed for every old save or emulator.
 
 The local development build has been tested with mGBA 0.10.5. This does not imply certification of every emulator or device.

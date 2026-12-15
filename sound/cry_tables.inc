@@ -479,6 +479,8 @@ gCryTable::
 	cry Cry_Imported_WOOPER_PALDEAN
 	cry Cry_Imported_CLODSIRE
 
+	cry Cry_Sudowoodo
+
 	.align 2
 gCryTable_Reverse::
 	cry_reverse Cry_Bulbasaur
@@ -957,3 +959,4 @@ gCryTable_Reverse::
 	cry_reverse Cry_Imported_SIRFETCHD
 	cry_reverse Cry_Imported_WOOPER_PALDEAN
 	cry_reverse Cry_Imported_CLODSIRE
+	cry_reverse Cry_Sudowoodo
