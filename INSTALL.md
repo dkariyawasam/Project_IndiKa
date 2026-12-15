@@ -1,11 +1,13 @@
-# Instructions
+# Building Pokémon Expeditions Kanto
 
-These instructions explain how to set up the tools required to build **pokefirered**, which assembles the source files into a ROM.
+These instructions explain how to build this project from source. To play a release, use the [BPS installation instructions](RELEASE.md) instead.
+
+The supported release build is English FireRed revision 0 using agbcc and `make COMPARE=0`. The platform setup below is adapted from pret’s guide; its example checkout folder is named `pokefirered`. If your checkout is named `Project_IndiKa`, substitute that path in `cd` and agbcc installation commands.
 
 These instructions come with notes which can be expanded by clicking the "<i>Note...</i>" text.
 In general, you should not need to open these unless if you get an error or if you need additional clarification.
 
-If you run into trouble, ask for help on Discord or IRC (see [README.md](README.md)).
+If you run into trouble, report the build error in [project issues](https://github.com/dkariyawasam/Project_IndiKa/issues), including your operating system, command and error output.
 
 ## Windows
 Windows has instructions for building with three possible terminals, providing 3 different options in case the user stumbles upon unexpected errors.
@@ -107,7 +109,7 @@ cd /mnt/c/Users/<user>/Desktop/decomps
 
 If this works, then proceed to [Installation](#installation).
 
-Otherwise, ask for help on Discord or IRC (see [README.md](README.md)), or continue reading below for [Windows instructions using msys2](#windows-msys2).
+Otherwise, report the build error in [project issues](https://github.com/dkariyawasam/Project_IndiKa/issues), including your operating system, command and error output, or continue reading below for [Windows instructions using msys2](#windows-msys2).
 
 ## Windows (msys2)
 
@@ -180,7 +182,7 @@ cd Desktop/decomps
 
 If this works, then proceed to [Installation](#installation).
 
-Otherwise, ask for help on Discord or IRC (see [README.md](README.md)), or continue reading below for [Windows instructions using Cygwin](#windows-cygwin).
+Otherwise, report the build error in [project issues](https://github.com/dkariyawasam/Project_IndiKa/issues), including your operating system, command and error output, or continue reading below for [Windows instructions using Cygwin](#windows-cygwin).
 
 ## Windows (Cygwin)
 1. If devkitARM is **not installed**, then follow the instructions used to [install devkitARM](#installing-devkitarm) for the msys2 setup before continuing. *Remember to not continue following the msys2 instructions by mistake!*
@@ -248,7 +250,7 @@ Note that the directory **must exist** in Windows. If you want to store pokefire
 >   Note 2: Windows path names are case-insensitive so adhering to capitalization isn't needed
 </details>
 
-If this works, then proceed to [Installation](#installation). Otherwise, ask for help on Discord or IRC (see [README.md](README.md)).
+If this works, then proceed to [Installation](#installation). Otherwise, report the build error in [project issues](https://github.com/dkariyawasam/Project_IndiKa/issues), including your operating system, command and error output.
 
 ## macOS
 1. If the Xcode Command Line Tools are not installed, download the tools [here](https://developer.apple.com/xcode/resources/), open your Terminal, and run the following command:
@@ -327,7 +329,7 @@ Note that the directory **must exist** in the folder system. If you want to stor
 >   Note: If the path has spaces, then the path must be wrapped with quotations, e.g. `cd "Desktop/decomp folder"`
 </details>
 
-If this works, then proceed to [Installation](#installation). Otherwise, ask for help on Discord or IRC (see [README.md](README.md)).
+If this works, then proceed to [Installation](#installation). Otherwise, report the build error in [project issues](https://github.com/dkariyawasam/Project_IndiKa/issues), including your operating system, command and error output.
 
 ## Linux
 Open Terminal and enter the following commands, depending on which distro you're using.
@@ -369,7 +371,7 @@ _(Specific instructions for other distributions would be greatly appreciated!)_
 ### Choosing where to store pokefirered (Linux)
 At this point, you can choose a folder to store pokefirered (and agbcc) into. If so, you'll have to account for the modified folder path when changing directory to the pokefirered folder.
 
-If this works, then proceed to [Installation](#installation). Otherwise, ask for help on Discord or IRC (see [README.md](README.md)).
+If this works, then proceed to [Installation](#installation). Otherwise, report the build error in [project issues](https://github.com/dkariyawasam/Project_IndiKa/issues), including your operating system, command and error output.
 
 ## Installation
 
@@ -384,7 +386,7 @@ If this works, then proceed to [Installation](#installation). Otherwise, ask for
 1. If pokefirered is not already downloaded (some users may prefer to download pokefirered via a git client like GitHub Desktop), run:
 
     ```bash
-    git clone https://github.com/pret/pokefirered
+    git clone https://github.com/dkariyawasam/Project_IndiKa.git pokefirered
     ```
 
     <details>
@@ -446,7 +448,7 @@ cd pokefirered
 ```
 To build **pokefirered.gba** (Note: to speed up builds, see [Parallel builds](#parallel-builds)):
 ```bash
-make
+make COMPARE=0
 ```
 If it has built successfully you will have the output file **pokefirered.gba** in your project folder.
 <details>
@@ -454,17 +456,9 @@ If it has built successfully you will have the output file **pokefirered.gba** i
 > If you switched terminals since the last build (e.g. from msys2 to WSL1), you must run `make clean-tools` once before any subsequent `make` commands.
 </details>
 
-## Build pokeleafgreen and REV1
-Pokemon FireRed and LeafGreen were both released together. As such, this project is capable of building both ROMs. To do so, simply run
-```bash
-make leafgreen
-```
+## Other build targets
 
-This project can also build the version 1.1 ROMs of both FireRed and LeafGreen. To build each, run
-```bash
-make firered_rev1  # for FireRed 1.1
-make leafgreen_rev1  # for LeafGreen 1.1
-```
+Upstream LeafGreen, revision 1 and modern-compiler targets remain in the build system. They are not the supported or tested Expeditions release configuration. Use the default FireRed revision 0 agbcc build above.
 
 # Building guidance
 
@@ -478,31 +472,19 @@ nproc
 ```
 Builds can then be sped up by running the following command:
 ```bash
-make -j<output of nproc>
+make COMPARE=0 -j<output of nproc>
 ```
 Replace `<output of nproc>` with the number that the `nproc` command returned.
 
 `nproc` is not available on macOS. The alternative is `sysctl -n hw.ncpu` ([relevant Stack Overflow thread](https://stackoverflow.com/questions/1715580)).
 
-## Compare ROM to the original
+## Verifying a build
 
-For contributing, or if you'd simply like to verify that your ROM is identical to the original game, run:
-```bash
-make compare  # or compare_leafgreen, compare_firered_rev1, compare_leafgreen_rev1
-```
-If it matches, you will see the following at the end of the output:
-```bash
-pokefirered.gba: OK
-```
-If there are any changes from the original game, you will instead see:
-```bash
-pokefirered.gba: FAILED
-shasum: WARNING: 1 computed checksum did NOT match
-```
+Expeditions intentionally differs from vanilla FireRed. The upstream `make compare` target checks the original game checksum, so it is not a validation step for this modification. Build with `make COMPARE=0`, inspect the game, and verify release patches using the [packaging instructions](RELEASE.md#maintainer-packaging).
 
 ## devkitARM's C compiler
 
-This project supports the `arm-none-eabi-gcc` compiler included with devkitARM. If devkitARM (a.k.a. gba-dev) has already been installed as part of the platform-specific instructions, simply run:
+The inherited build system also has an experimental `arm-none-eabi-gcc` target. It is not the tested release configuration; the supported build uses agbcc. For development experiments only: If devkitARM (a.k.a. gba-dev) has already been installed as part of the platform-specific instructions, simply run:
 ```bash
 make modern  # or leafgreen_modern, firered_rev1_modern, leafgreen_rev1_modern
 ```
