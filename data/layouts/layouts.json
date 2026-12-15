@@ -141,9 +141,9 @@
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding2",
-      "border_filepath": "data/layouts/House4/border.bin",
-      "blockdata_filepath": "data/layouts/House4/map.bin"
+      "secondary_tileset": "gTileset_GenericBuilding1",
+      "border_filepath": "data/layouts/House1/border.bin",
+      "blockdata_filepath": "data/layouts/House1/map.bin"
     },
     {
       "id": "LAYOUT_CELADON_CITY_GYM",
@@ -184,14 +184,14 @@
     {
       "id": "LAYOUT_UNUSED1",
       "name": "Unused1_Layout",
-      "width": 12,
-      "height": 12,
+      "width": 11,
+      "height": 9,
       "border_width": 2,
       "border_height": 2,
-      "primary_tileset": "NULL",
-      "secondary_tileset": "gTileset_Dummy1",
-      "border_filepath": "data/layouts/Unused1/border.bin",
-      "blockdata_filepath": "data/layouts/Unused1/map.bin"
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding1",
+      "border_filepath": "data/layouts/House1/border.bin",
+      "blockdata_filepath": "data/layouts/House1/map.bin"
     },
     {
       "id": "LAYOUT_VERMILION_CITY_GYM",
@@ -1804,26 +1804,26 @@
     {
       "id": "LAYOUT_SAFFRON_CITY_NORTH_SOUTH_ENTRANCE",
       "name": "SaffronCity_NorthSouthEntrance_Layout",
-      "width": 9,
-      "height": 11,
+      "width": 15,
+      "height": 12,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_GenericBuilding2",
-      "border_filepath": "data/layouts/SaffronCity_NorthSouthEntrance/border.bin",
-      "blockdata_filepath": "data/layouts/SaffronCity_NorthSouthEntrance/map.bin"
+      "border_filepath": "data/layouts/Route22_NorthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/Route22_NorthEntrance/map.bin"
     },
     {
       "id": "LAYOUT_SAFFRON_CITY_EAST_WEST_ENTRANCE",
       "name": "SaffronCity_EastWestEntrance_Layout",
-      "width": 13,
-      "height": 9,
+      "width": 15,
+      "height": 12,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_GenericBuilding2",
-      "border_filepath": "data/layouts/SaffronCity_EastWestEntrance/border.bin",
-      "blockdata_filepath": "data/layouts/SaffronCity_EastWestEntrance/map.bin"
+      "border_filepath": "data/layouts/Route22_NorthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/Route22_NorthEntrance/map.bin"
     },
     {
       "id": "LAYOUT_DIGLETTS_CAVE_NORTH_ENTRANCE",
@@ -1960,14 +1960,14 @@
     {
       "id": "LAYOUT_ROUTE2_ENTRANCE",
       "name": "Route2_Entrance_Layout",
-      "width": 11,
-      "height": 9,
+      "width": 15,
+      "height": 12,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_GenericBuilding2",
-      "border_filepath": "data/layouts/Route2_Entrance/border.bin",
-      "blockdata_filepath": "data/layouts/Route2_Entrance/map.bin"
+      "border_filepath": "data/layouts/Route22_NorthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/Route22_NorthEntrance/map.bin"
     },
     {
       "id": "LAYOUT_ROUTE22_NORTH_ENTRANCE",
@@ -2098,8 +2098,8 @@
       "border_height": 2,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_RestaurantHotel",
-      "border_filepath": "data/layouts/CeladonCity_Restaurant_Duplicate/border.bin",
-      "blockdata_filepath": "data/layouts/CeladonCity_Restaurant_Duplicate/map.bin"
+      "border_filepath": "data/layouts/CeladonCity_Restaurant/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_Restaurant/map.bin"
     },
     {
       "id": "LAYOUT_CELADON_CITY_HOTEL_DUPLICATE",
@@ -2110,8 +2110,8 @@
       "border_height": 2,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_RestaurantHotel",
-      "border_filepath": "data/layouts/CeladonCity_Hotel_Duplicate/border.bin",
-      "blockdata_filepath": "data/layouts/CeladonCity_Hotel_Duplicate/map.bin"
+      "border_filepath": "data/layouts/CeladonCity_Hotel/border.bin",
+      "blockdata_filepath": "data/layouts/CeladonCity_Hotel/map.bin"
     },
     {
       "id": "LAYOUT_FUCHSIA_FOREST",
@@ -2182,8 +2182,8 @@
       "border_height": 2,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_SeafoamIslands",
-      "border_filepath": "data/layouts/SeafoamIslands_B3F_CurrentStopped/border.bin",
-      "blockdata_filepath": "data/layouts/SeafoamIslands_B3F_CurrentStopped/map.bin"
+      "border_filepath": "data/layouts/SeafoamIslands_1F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_1F/map.bin"
     },
     {
       "id": "LAYOUT_SEAFOAM_ISLANDS_B4F_CURRENT_STOPPED",
@@ -2194,8 +2194,8 @@
       "border_height": 2,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_SeafoamIslands",
-      "border_filepath": "data/layouts/SeafoamIslands_B4F_CurrentStopped/border.bin",
-      "blockdata_filepath": "data/layouts/SeafoamIslands_B4F_CurrentStopped/map.bin"
+      "border_filepath": "data/layouts/SeafoamIslands_B4F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B4F/map.bin"
     },
     {
       "id": "LAYOUT_ROCKET_LEAGUE_LOBBY",
@@ -2344,26 +2344,26 @@
     {
       "id": "LAYOUT_DIGLETTCAVE_B2F_NEW",
       "name": "diglettcave_b2f_new",
-      "width": 104,
+      "width": 92,
       "height": 50,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_DiglettsCave",
-      "border_filepath": "data/layouts/diglettcave_b2f_new/border.bin",
-      "blockdata_filepath": "data/layouts/diglettcave_b2f_new/map.bin"
+      "border_filepath": "data/layouts/DiglettsCave_B2F/border.bin",
+      "blockdata_filepath": "data/layouts/DiglettsCave_B2F/map.bin"
     },
     {
       "id": "LAYOUT_ROUTE15_NEW",
       "name": "route15_new",
-      "width": 72,
-      "height": 37,
+      "width": 56,
+      "height": 50,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_ViridianCity",
-      "border_filepath": "data/layouts/route15_new/border.bin",
-      "blockdata_filepath": "data/layouts/route15_new/map.bin"
+      "secondary_tileset": "gTileset_FuchsiaCityTown",
+      "border_filepath": "data/layouts/Route15/border.bin",
+      "blockdata_filepath": "data/layouts/Route15/map.bin"
     },
     {
       "id": "LAYOUT_CELADON_CITY_BERRY_PATCH",
@@ -2401,5 +2401,18 @@
       "border_filepath": "data/layouts/Route19_East/border.bin",
       "blockdata_filepath": "data/layouts/Route19_East/map.bin"
     }
+  ],
+  "retired_layouts": [
+    "LAYOUT_HOUSE4",
+    "LAYOUT_UNUSED1",
+    "LAYOUT_SAFFRON_CITY_NORTH_SOUTH_ENTRANCE",
+    "LAYOUT_SAFFRON_CITY_EAST_WEST_ENTRANCE",
+    "LAYOUT_ROUTE2_ENTRANCE",
+    "LAYOUT_CELADON_CITY_RESTAURANT_DUPLICATE",
+    "LAYOUT_CELADON_CITY_HOTEL_DUPLICATE",
+    "LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED",
+    "LAYOUT_SEAFOAM_ISLANDS_B4F_CURRENT_STOPPED",
+    "LAYOUT_DIGLETTCAVE_B2F_NEW",
+    "LAYOUT_ROUTE15_NEW"
   ]
 }

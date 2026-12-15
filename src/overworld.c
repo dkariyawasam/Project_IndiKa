@@ -52,6 +52,7 @@
 #include "constants/cable_club.h"
 #include "constants/event_objects.h"
 #include "constants/maps.h"
+#include "constants/layouts.h"
 #include "constants/region_map_sections.h"
 #include "constants/songs.h"
 #include "constants/sound.h"
@@ -790,7 +791,15 @@ void SetEscapeWarp(s8 mapGroup, s8 mapNum, s8 warpId, s8 x, s8 y)
 
 void SetWarpDestinationToEscapeWarp(void)
 {
-    sWarpDestination = gSaveBlock1Ptr->escapeWarp;
+    struct WarpData *warp = &gSaveBlock1Ptr->escapeWarp;
+
+    // Older saves inside Fuchsia Forest still remember the former entrance.
+    if (warp->mapGroup == MAP_GROUP(MAP_ROUTE15)
+     && warp->mapNum == MAP_NUM(MAP_ROUTE15)
+     && warp->warpId == WARP_ID_NONE
+     && warp->x == 27 && warp->y == 19)
+        warp->y = 23;
+    sWarpDestination = *warp;
 }
 
 void SetFixedDiveWarp(s8 mapGroup, s8 mapNum, s8 warpId, s8 x, s8 y)
@@ -1925,9 +1934,40 @@ static bool8 MigrateCoastalSaveLocation(void)
     return moved;
 }
 
+static bool8 MigrateRetiredLayout(void)
+{
+    switch (gSaveBlock1Ptr->mapLayoutId)
+    {
+    case LAYOUT_HOUSE4:
+    case LAYOUT_UNUSED1:
+    case LAYOUT_SEAFOAM_ISLANDS_B1F:
+    case LAYOUT_SEAFOAM_ISLANDS_B3F:
+    case LAYOUT_SAFFRON_CITY_NORTH_SOUTH_ENTRANCE:
+    case LAYOUT_SAFFRON_CITY_EAST_WEST_ENTRANCE:
+    case LAYOUT_POKEMON_LEAGUE_LORELEIS_ROOM:
+    case LAYOUT_POKEMON_LEAGUE_LANCES_ROOM:
+    case LAYOUT_ROUTE21_SOUTH:
+    case LAYOUT_ROUTE2_ENTRANCE:
+    case LAYOUT_CELADON_CITY_RESTAURANT_DUPLICATE:
+    case LAYOUT_CELADON_CITY_HOTEL_DUPLICATE:
+    case LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED:
+    case LAYOUT_SEAFOAM_ISLANDS_B4F_CURRENT_STOPPED:
+    case LAYOUT_DIGLETTCAVE_B2F_NEW:
+    case LAYOUT_ROUTE15_NEW:
+        MigrateRetiredMapLocation();
+        gSaveBlock1Ptr->mapLayoutId = Overworld_GetMapHeaderByGroupAndId(
+            gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum)->mapLayoutId;
+        return TRUE;
+    default:
+        return FALSE;
+    }
+}
+
 void CB2_ContinueSavedGame(void)
 {
-    bool8 movedCoastalSave = MigrateCoastalSaveLocation();
+    bool8 reloadSavedMap = MigrateCoastalSaveLocation();
+
+    reloadSavedMap |= MigrateRetiredLayout();
 
     RemoveRetiredItemsFromSave();
     FieldClearVBlankHBlankCallbacks();
@@ -1951,7 +1991,7 @@ void CB2_ContinueSavedGame(void)
         WarpIntoMap();
         SetMainCallback2(CB2_LoadMap);
     }
-    else if (movedCoastalSave)
+    else if (reloadSavedMap)
     {
         // Reload terrain and objects instead of restoring the old map snapshot.
         SetWarpDestination(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum,
