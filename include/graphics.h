@@ -4672,6 +4672,7 @@ extern const u8 gMonFootprint_Clodsire[];
 
 
 extern const u32 gMonFrontPic_Kinkabuto[];
+extern const u32 gMonBackPic_Kinkabuto[];
 extern const u32 gMonPalette_Kinkabuto[];
 
 extern const u32 gMonFrontPic_Amunyte[];
