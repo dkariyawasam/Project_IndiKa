@@ -4674,10 +4674,12 @@ extern const u8 gMonFootprint_Clodsire[];
 extern const u32 gMonFrontPic_Kinkabuto[];
 extern const u32 gMonBackPic_Kinkabuto[];
 extern const u32 gMonPalette_Kinkabuto[];
+extern const u32 gMonShinyPalette_Kinkabuto[];
 
 extern const u32 gMonFrontPic_Amunyte[];
 extern const u32 gMonBackPic_Amunyte[];
 extern const u32 gMonPalette_Amunyte[];
+extern const u32 gMonShinyPalette_Amunyte[];
 
 
 
@@ -4732,10 +4734,12 @@ extern const u32 gItemIconPalette_MarshFinder[];
 extern const u32 gMonFrontPic_Kabustar[];
 extern const u32 gMonBackPic_Kabustar[];
 extern const u32 gMonPalette_Kabustar[];
+extern const u32 gMonShinyPalette_Kabustar[];
 
 extern const u32 gMonFrontPic_Aeropteryx[];
 extern const u32 gMonBackPic_Aeropteryx[];
 extern const u32 gMonPalette_Aeropteryx[];
+extern const u32 gMonShinyPalette_Aeropteryx[];
 
 extern const u8 gMonIcon_Kabustar[];
 
@@ -4748,6 +4752,7 @@ extern const u8 gMonIcon_Aeropteryx[];
 extern const u32 gMonFrontPic_Kabuknight[];
 extern const u32 gMonBackPic_Kabuknight[];
 extern const u32 gMonPalette_Kabuknight[];
+extern const u32 gMonShinyPalette_Kabuknight[];
 
 extern const u8 gMonIcon_Kabuknight[];
 
@@ -4755,6 +4760,7 @@ extern const u8 gMonFootprint_FeebasKantonian[];
 extern const u32 gMonFrontPic_FeebasKantonian[];
 extern const u32 gMonBackPic_FeebasKantonian[];
 extern const u32 gMonPalette_FeebasKantonian[];
+extern const u32 gMonShinyPalette_FeebasKantonian[];
 
 extern const u8 gMonFootprint_Kabustar[];
 

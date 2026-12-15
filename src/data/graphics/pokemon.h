@@ -2816,20 +2816,24 @@ const u8 gMonIcon_GalarianWeezing[] = INCBIN_U8("graphics/pokemon/weezing_galari
 const u32 gMonFrontPic_Kinkabuto[] = INCBIN_U32("graphics/pokemon/kinkabuto/front.4bpp.lz");
 const u32 gMonBackPic_Kinkabuto[] = INCBIN_U32("graphics/pokemon/kinkabuto/back.4bpp.lz");
 const u32 gMonPalette_Kinkabuto[] = INCBIN_U32("graphics/pokemon/kinkabuto/normal.gbapal.lz");
+const u32 gMonShinyPalette_Kinkabuto[] = INCBIN_U32("graphics/pokemon/kinkabuto/shiny.gbapal.lz");
 
 const u32 gMonFrontPic_Amunyte[] = INCBIN_U32("graphics/pokemon/amunyte/front.4bpp.lz");
 const u32 gMonBackPic_Amunyte[] = INCBIN_U32("graphics/pokemon/amunyte/back.4bpp.lz");
 const u32 gMonPalette_Amunyte[] = INCBIN_U32("graphics/pokemon/amunyte/normal.gbapal.lz");
+const u32 gMonShinyPalette_Amunyte[] = INCBIN_U32("graphics/pokemon/amunyte/shiny.gbapal.lz");
 
 
 
 const u32 gMonFrontPic_Kabustar[] = INCBIN_U32("graphics/pokemon/kabustar/front.4bpp.lz");
 const u32 gMonBackPic_Kabustar[] = INCBIN_U32("graphics/pokemon/kabustar/back.4bpp.lz");
 const u32 gMonPalette_Kabustar[] = INCBIN_U32("graphics/pokemon/kabustar/normal.gbapal.lz");
+const u32 gMonShinyPalette_Kabustar[] = INCBIN_U32("graphics/pokemon/kabustar/shiny.gbapal.lz");
 
 const u32 gMonFrontPic_Aeropteryx[] = INCBIN_U32("graphics/pokemon/aeropteryx/front.4bpp.lz");
 const u32 gMonBackPic_Aeropteryx[] = INCBIN_U32("graphics/pokemon/aeropteryx/back.4bpp.lz");
 const u32 gMonPalette_Aeropteryx[] = INCBIN_U32("graphics/pokemon/aeropteryx/normal.gbapal.lz");
+const u32 gMonShinyPalette_Aeropteryx[] = INCBIN_U32("graphics/pokemon/aeropteryx/shiny.gbapal.lz");
 
 const u8 gMonIcon_Kabustar[] = INCBIN_U8("graphics/pokemon/kabustar/icon.4bpp");
 
@@ -2842,6 +2846,7 @@ const u8 gMonIcon_Aeropteryx[] = INCBIN_U8("graphics/pokemon/aeropteryx/icon.4bp
 const u32 gMonFrontPic_Kabuknight[] = INCBIN_U32("graphics/pokemon/kabuknight/front.4bpp.lz");
 const u32 gMonBackPic_Kabuknight[] = INCBIN_U32("graphics/pokemon/kabuknight/back.4bpp.lz");
 const u32 gMonPalette_Kabuknight[] = INCBIN_U32("graphics/pokemon/kabuknight/normal.gbapal.lz");
+const u32 gMonShinyPalette_Kabuknight[] = INCBIN_U32("graphics/pokemon/kabuknight/shiny.gbapal.lz");
 
 const u8 gMonIcon_Kabuknight[] = INCBIN_U8("graphics/pokemon/kabuknight/icon.4bpp");
 
@@ -2860,6 +2865,7 @@ const u8 gMonFootprint_Aeropteryx[] = INCBIN_U8("graphics/pokemon/aeropteryx/foo
 const u32 gMonFrontPic_FeebasKantonian[] = INCBIN_U32("graphics/pokemon/feebas_kantonian/front.4bpp.lz");
 const u32 gMonBackPic_FeebasKantonian[] = INCBIN_U32("graphics/pokemon/feebas_kantonian/back.4bpp.lz");
 const u32 gMonPalette_FeebasKantonian[] = INCBIN_U32("graphics/pokemon/feebas_kantonian/normal.gbapal.lz");
+const u32 gMonShinyPalette_FeebasKantonian[] = INCBIN_U32("graphics/pokemon/feebas_kantonian/shiny.gbapal.lz");
 
 const u32 gMonFrontPic_PonytaGalarian[] = INCBIN_U32("graphics/pokemon/ponyta_galarian/front.4bpp.lz");
 
