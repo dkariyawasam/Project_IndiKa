@@ -421,7 +421,7 @@
   ],
   "saveCompatibility": {
     "baseline": "1.0",
-    "baselineEstablished": false,
-    "allowPreReleaseSlotReuse": true
+    "baselineEstablished": true,
+    "allowPreReleaseSlotReuse": false
   }
 }

@@ -2,7 +2,7 @@
 
 An unofficial FireRed fan modification about exploration, research and the different ways Pokémon grow. Created by Dee Kariyawasam.
 
-**Public beta; development towards v1.0.** Player releases use BPS patches. No full game ROM or save belongs in a release download. See [installation and release instructions](RELEASE.md) and [rights and attribution](RIGHTS.md). The project is not affiliated with or endorsed by the original rights holders.
+**Version 1.0.** Player releases use BPS patches. No full game ROM or save belongs in a release download. See [installation and release instructions](RELEASE.md) and [rights and attribution](RIGHTS.md). The project is not affiliated with or endorsed by the original rights holders.
 
 ## Features
 
@@ -20,9 +20,9 @@ An unofficial FireRed fan modification about exploration, research and the diffe
 
 ## Development status
 
-The latest packaged public beta is v0.94. This README describes the current source, which also includes the completed custom Pokémon artwork and the new 295-Pokémon completion rules. Those later changes require a new patch; they are not included in the existing v0.94 package.
+Version 1.0 includes the completed custom Pokémon artwork and the 295-Pokémon completion rules. Start a new game: earlier beta saves are not supported. Save compatibility starts with v1.0.
 
-The final release pass remains open. Patch Disc distribution and Porygon3 acquisition are unavailable and are not promised for v1.0. See [release scope and current limitations](RELEASE.md#preview-scope).
+Patch Disc distribution and Porygon3 acquisition remain unavailable in v1.0. See [release scope and current limitations](RELEASE.md#preview-scope).
 
 ## Completion and rewards
 

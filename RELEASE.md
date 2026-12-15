@@ -1,6 +1,6 @@
 # Installing Pokémon Expeditions Kanto
 
-The latest packaged release is v0.94 Public Beta. The current source contains later changes intended for the next release, not yet included in that package. Player distribution is a BPS patch with credits and checksums. A patch is not legal clearance for the underlying content; see [rights and attribution](RIGHTS.md).
+Version 1.0 is the current release build. Player distribution is a BPS patch with credits and checksums. A patch is not legal clearance for the underlying content; see [rights and attribution](RIGHTS.md).
 
 ## Required base
 
@@ -21,7 +21,7 @@ Use an unmodified English Pokémon FireRed revision 0 file obtained and used in 
 
 ### Updating an existing game
 
-Save compatibility starts with v1.0. Earlier beta saves are not supported by the v1.0 release; start a new game. Before v1.0, Studio may reuse explicitly retired species and Pokédex slots. When publishing v1.0, set `saveCompatibility.baselineEstablished` to `true` and `saveCompatibility.allowPreReleaseSlotReuse` to `false` in `studio-project.json`. After that baseline, assigned species and saved Pokédex IDs must remain stable.
+Save compatibility starts with v1.0. Earlier beta saves are not supported by the v1.0 release; start a new game. The v1.0 baseline is now locked in Studio: retired slots can no longer be reused automatically. Assigned species and saved Pokédex IDs must remain stable for future compatible releases.
 
 Keep an untouched backup of your battery save (`.sav`). Copy the save beside the newly patched ROM with the same filename stem, or use your emulator’s battery-save import option. Load it through **CONTINUE**. Do not carry an emulator save state between builds. Compatibility is not guaranteed for every old save or emulator.
 
@@ -31,11 +31,11 @@ The local development build has been tested with mGBA 0.10.5. This does not impl
 
 The existing v0.94 package includes the Route 13 ferry landing and coastal connections, town colour updates, and Omatops’ back sprite and party icon. Its packaged instructions describe that version.
 
-The current source additionally has finished front sprites, back sprites, party icons and shiny palettes for all eleven custom Pokémon/forms. It uses the 295-native-Pokémon completion requirement described in [the README](README.md#completion-and-rewards). These changes await a new release package.
+Version 1.0 additionally has finished front sprites, back sprites, party icons and shiny palettes for all eleven custom Pokémon/forms. It uses the 295-native-Pokémon completion requirement described in [the README](README.md#completion-and-rewards). These changes are included in the v1.0 patch.
 
 Targeted in-game tests have covered custom abilities, including switching and double battles; normal and shiny custom Pokémon sprites and icons; and native Pokédex completion and habitat rewards, including full bags, repeat claims and saving/reloading. These checks do not replace a fresh full playthrough of the final packaged build.
 
-Patch Disc distribution and Porygon3 acquisition remain unavailable and are not promised for v1.0. The final release build, patch verification and release notes still need to be prepared.
+Patch Disc distribution and Porygon3 acquisition remain unavailable in v1.0. See the package manifest for build and patch verification results. A fresh full playthrough of the final packaged build has not been completed.
 
 If you can identify missing creators, contact Dee Kariyawasam through the project release page or repository issues. Do not upload ROMs or personal saves with reports.
 
